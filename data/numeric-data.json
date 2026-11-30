@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "refreshedAt": "2026-11-30T03:53:32.633293-06:00",
+  "refreshedAt": "2026-11-30T05:01:53.640724-06:00",
   "assets": [
     {
       "symbol": "HBAR",
@@ -8,69 +8,67 @@
       "peer": "Payments",
       "chain": "Hedera",
       "market": {
-        "market_cap": 2279846809,
-        "total_volume": 39601432,
+        "market_cap": 2301760316,
+        "total_volume": 42756917,
         "circulating_supply": 44327581712.41003,
         "total_supply": 50000000000.0,
         "max_supply": 50000000000.0,
-        "ath_change_percentage": -90.96466,
-        "current_price": 0.051432,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -27.7245
+        "ath_change_percentage": -90.87781,
+        "current_price": 0.051926,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -28.1566
       },
-      "turnover": 1.737021621087349,
-      "tradingActivity": 1.737021621087349,
+      "turnover": 1.857574687633115,
+      "tradingActivity": 1.857574687633115,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.051432,
-        "change30d": -27.7245,
-        "athDistance": -90.96466,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.051926,
+        "change30d": -28.1566,
+        "athDistance": -90.87781,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 44327581712.41003,
         "source": "https://www.coingecko.com/en/coins/hedera-hashgraph"
       },
       "gapObservations": [
         {
           "metric": "stables",
-          "label": "Stablecoin USD value",
           "change30d": 8.675412562966711,
-          "priceChange30d": -27.7245,
+          "priceChange30d": -28.1566,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Stablecoin USD value up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://stablecoins.llama.fi/stablecoincharts/Hedera",
           "priceSource": "https://www.coingecko.com/en/coins/hedera-hashgraph"
         }
@@ -609,47 +607,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             28490574.0
           ],
           [
+            "Oct 30",
+            29723587.0
+          ],
+          [
+            "Oct 31",
+            29915444.0
+          ],
+          [
             "Nov 01",
             29007030.0
+          ],
+          [
+            "Nov 02",
+            23423460.0
+          ],
+          [
+            "Nov 03",
+            25272434.0
           ],
           [
             "Nov 04",
             26103298.0
           ],
           [
+            "Nov 05",
+            24841921.0
+          ],
+          [
+            "Nov 06",
+            24728946.0
+          ],
+          [
             "Nov 07",
             24508105.0
+          ],
+          [
+            "Nov 08",
+            23642570.0
+          ],
+          [
+            "Nov 09",
+            23114712.0
           ],
           [
             "Nov 10",
             23386982.0
           ],
           [
+            "Nov 11",
+            22764701.0
+          ],
+          [
+            "Nov 12",
+            22562160.0
+          ],
+          [
             "Nov 13",
             21622290.0
+          ],
+          [
+            "Nov 14",
+            20246151.0
+          ],
+          [
+            "Nov 15",
+            20904184.0
           ],
           [
             "Nov 16",
             20405782.0
           ],
           [
+            "Nov 17",
+            21629464.0
+          ],
+          [
+            "Nov 18",
+            21006485.0
+          ],
+          [
             "Nov 19",
             20324094.0
+          ],
+          [
+            "Nov 20",
+            19387502.0
+          ],
+          [
+            "Nov 21",
+            19366360.0
           ],
           [
             "Nov 22",
             19355608.0
           ],
           [
+            "Nov 23",
+            19645455.0
+          ],
+          [
+            "Nov 24",
+            19020412.0
+          ],
+          [
             "Nov 25",
             19649683.0
+          ],
+          [
+            "Nov 26",
+            20404841.0
+          ],
+          [
+            "Nov 27",
+            20387957.0
           ],
           [
             "Nov 28",
@@ -657,12 +734,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 2.140283460598691,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Payments"
+        }
       }
     },
     {
@@ -671,69 +746,67 @@
       "peer": "Payments",
       "chain": "XRPL",
       "market": {
-        "market_cap": 59383667356,
-        "total_volume": 1223198288,
+        "market_cap": 59886399289,
+        "total_volume": 1198939764,
         "circulating_supply": 63516606953.0,
         "total_supply": 99985583260.0,
         "max_supply": 100000000000.0,
-        "ath_change_percentage": -74.36,
-        "current_price": 0.934931,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -24.4918
+        "ath_change_percentage": -74.14293,
+        "current_price": 0.942846,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -24.3301
       },
-      "turnover": 2.059822746660342,
-      "tradingActivity": 2.059822746660342,
+      "turnover": 2.0020234614777093,
+      "tradingActivity": 2.0020234614777093,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.934931,
-        "change30d": -24.4918,
-        "athDistance": -74.36,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.942846,
+        "change30d": -24.3301,
+        "athDistance": -74.14293,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 63516606953.0,
         "source": "https://www.coingecko.com/en/coins/ripple"
       },
       "gapObservations": [
         {
           "metric": "fees",
-          "label": "Fees paid",
           "change30d": 22.241964569852545,
-          "priceChange30d": -24.4918,
+          "priceChange30d": -24.3301,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Fees paid up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://api.llama.fi/summary/fees/xrpl?dataType=dailyFees",
           "priceSource": "https://www.coingecko.com/en/coins/ripple"
         }
@@ -1272,47 +1345,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             36495882.0
           ],
           [
+            "Oct 30",
+            37847235.0
+          ],
+          [
+            "Oct 31",
+            37651639.0
+          ],
+          [
             "Nov 01",
             37528413.0
+          ],
+          [
+            "Nov 02",
+            37534546.0
+          ],
+          [
+            "Nov 03",
+            38432790.0
           ],
           [
             "Nov 04",
             39302733.0
           ],
           [
+            "Nov 05",
+            36488124.0
+          ],
+          [
+            "Nov 06",
+            35640808.0
+          ],
+          [
             "Nov 07",
             35161007.0
+          ],
+          [
+            "Nov 08",
+            33852094.0
+          ],
+          [
+            "Nov 09",
+            33690294.0
           ],
           [
             "Nov 10",
             32253820.0
           ],
           [
+            "Nov 11",
+            32426540.0
+          ],
+          [
+            "Nov 12",
+            32258207.0
+          ],
+          [
             "Nov 13",
             31339793.0
+          ],
+          [
+            "Nov 14",
+            28823881.0
+          ],
+          [
+            "Nov 15",
+            30063042.0
           ],
           [
             "Nov 16",
             29692573.0
           ],
           [
+            "Nov 17",
+            30512705.0
+          ],
+          [
+            "Nov 18",
+            30936238.0
+          ],
+          [
             "Nov 19",
             30861197.0
+          ],
+          [
+            "Nov 20",
+            29318498.0
+          ],
+          [
+            "Nov 21",
+            29947694.0
           ],
           [
             "Nov 22",
             29748661.0
           ],
           [
+            "Nov 23",
+            30377828.0
+          ],
+          [
+            "Nov 24",
+            29678386.0
+          ],
+          [
             "Nov 25",
             30222845.0
+          ],
+          [
+            "Nov 26",
+            30309793.0
+          ],
+          [
+            "Nov 27",
+            30252342.0
           ],
           [
             "Nov 28",
@@ -1320,12 +1472,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -0.17538579097274853,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Payments"
+        }
       }
     },
     {
@@ -1334,69 +1484,67 @@
       "peer": "Payments",
       "chain": "Stellar",
       "market": {
-        "market_cap": 4345594089,
-        "total_volume": 79501824,
-        "circulating_supply": 35488966738.94329,
+        "market_cap": 4378783398,
+        "total_volume": 80144470,
+        "circulating_supply": 35488966767.51188,
         "total_supply": 50001786837.39707,
         "max_supply": null,
-        "ath_change_percentage": -86.01481,
-        "current_price": 0.122449,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -27.3524
+        "ath_change_percentage": -85.908,
+        "current_price": 0.123384,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -26.8283
       },
-      "turnover": 1.829481133574876,
-      "tradingActivity": 1.829481133574876,
+      "turnover": 1.830290807181872,
+      "tradingActivity": 1.830290807181872,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.122449,
-        "change30d": -27.3524,
-        "athDistance": -86.01481,
-        "asOf": "2026-11-30T09:52:56.000Z",
-        "circulating": 35488966738.94329,
+        "usd": 0.123384,
+        "change30d": -26.8283,
+        "athDistance": -85.908,
+        "asOf": "2026-11-30T11:00:43.000Z",
+        "circulating": 35488966767.51188,
         "source": "https://www.coingecko.com/en/coins/stellar"
       },
       "gapObservations": [
         {
           "metric": "stables",
-          "label": "Stablecoin USD value",
           "change30d": 27.01761215638716,
-          "priceChange30d": -27.3524,
+          "priceChange30d": -26.8283,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Stablecoin USD value up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://stablecoins.llama.fi/stablecoincharts/Stellar",
           "priceSource": "https://www.coingecko.com/en/coins/stellar"
         }
@@ -1935,47 +2083,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             214806259.0
           ],
           [
+            "Oct 30",
+            224799734.0
+          ],
+          [
+            "Oct 31",
+            223064013.0
+          ],
+          [
             "Nov 01",
             220475463.0
+          ],
+          [
+            "Nov 02",
+            216719054.0
+          ],
+          [
+            "Nov 03",
+            214651780.0
           ],
           [
             "Nov 04",
             221338082.0
           ],
           [
+            "Nov 05",
+            209359907.0
+          ],
+          [
+            "Nov 06",
+            208338666.0
+          ],
+          [
             "Nov 07",
             206182611.0
+          ],
+          [
+            "Nov 08",
+            202380063.0
+          ],
+          [
+            "Nov 09",
+            202607239.0
           ],
           [
             "Nov 10",
             200476386.0
           ],
           [
+            "Nov 11",
+            203531759.0
+          ],
+          [
+            "Nov 12",
+            200468868.0
+          ],
+          [
             "Nov 13",
             199330159.0
+          ],
+          [
+            "Nov 14",
+            189930628.0
+          ],
+          [
+            "Nov 15",
+            192800838.0
           ],
           [
             "Nov 16",
             190694803.0
           ],
           [
+            "Nov 17",
+            194480164.0
+          ],
+          [
+            "Nov 18",
+            190181460.0
+          ],
+          [
             "Nov 19",
             186355382.0
+          ],
+          [
+            "Nov 20",
+            181244886.0
+          ],
+          [
+            "Nov 21",
+            182760399.0
           ],
           [
             "Nov 22",
             181073019.0
           ],
           [
+            "Nov 23",
+            183450172.0
+          ],
+          [
+            "Nov 24",
+            176640457.0
+          ],
+          [
             "Nov 25",
             181095267.0
+          ],
+          [
+            "Nov 26",
+            179719996.0
+          ],
+          [
+            "Nov 27",
+            180270712.0
           ],
           [
             "Nov 28",
@@ -1983,12 +2210,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -3.470878830812796,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Payments"
+        }
       }
     },
     {
@@ -1997,24 +2222,24 @@
       "peer": "Payments",
       "chain": null,
       "market": {
-        "market_cap": 1969044502,
-        "total_volume": 41656516,
+        "market_cap": 1980824553,
+        "total_volume": 40922566,
         "circulating_supply": 14556178.164081175,
         "total_supply": 14612493.0,
         "max_supply": 14612493.0,
-        "ath_change_percentage": -68.35166,
-        "current_price": 135.27,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -28.9888
+        "ath_change_percentage": -68.16232,
+        "current_price": 136.08,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -31.1414
       },
-      "turnover": 2.1155700624180205,
-      "tradingActivity": 2.1155700624180205,
+      "turnover": 2.065935922392618,
+      "tradingActivity": 2.065935922392618,
       "coverage": 0,
       "dataAvailable": 0,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -2044,10 +2269,10 @@
         }
       },
       "priceContext": {
-        "usd": 135.27,
-        "change30d": -28.9888,
-        "athDistance": -68.35166,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 136.08,
+        "change30d": -31.1414,
+        "athDistance": -68.16232,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 14556178.164081175,
         "source": "https://www.coingecko.com/en/coins/quant-network"
       },
@@ -2086,15 +2311,12 @@
       },
       "visual": {
         "sparklineMetric": null,
-        "sparklineLabel": null,
         "sparkline": [],
         "sourceAsOf": null,
-        "change7d": null,
         "availabilityGauge": {
           "count": 0,
           "total": 4
-        },
-        "peerLabel": "Payments"
+        }
       }
     },
     {
@@ -2103,36 +2325,36 @@
       "peer": "Platforms",
       "chain": "ICP",
       "market": {
-        "market_cap": 1073264919,
-        "total_volume": 26055403,
+        "market_cap": 1091898547,
+        "total_volume": 26433899,
         "circulating_supply": 559123736.1140376,
-        "total_supply": 559124170.7272942,
+        "total_supply": 559124358.7738377,
         "max_supply": null,
-        "ath_change_percentage": -99.72603,
-        "current_price": 1.92,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -22.1491
+        "ath_change_percentage": -99.72128,
+        "current_price": 1.95,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -21.6373
       },
-      "turnover": 2.4276767589009403,
-      "tradingActivity": 2.4276767589009403,
+      "turnover": 2.420911638047999,
+      "tradingActivity": 2.420911638047999,
       "coverage": 2,
       "dataAvailable": 2,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
@@ -2150,10 +2372,10 @@
         }
       },
       "priceContext": {
-        "usd": 1.92,
-        "change30d": -22.1491,
-        "athDistance": -99.72603,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 1.95,
+        "change30d": -21.6373,
+        "athDistance": -99.72128,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 559123736.1140376,
         "source": "https://www.coingecko.com/en/coins/internet-computer"
       },
@@ -2442,47 +2664,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             7519095.0
           ],
           [
+            "Oct 30",
+            7802386.0
+          ],
+          [
+            "Oct 31",
+            7958193.0
+          ],
+          [
             "Nov 01",
             7920420.0
+          ],
+          [
+            "Nov 02",
+            7753298.0
+          ],
+          [
+            "Nov 03",
+            7765406.0
           ],
           [
             "Nov 04",
             8209159.0
           ],
           [
+            "Nov 05",
+            7630754.0
+          ],
+          [
+            "Nov 06",
+            7749028.0
+          ],
+          [
             "Nov 07",
             7767201.0
+          ],
+          [
+            "Nov 08",
+            7564258.0
+          ],
+          [
+            "Nov 09",
+            7644820.0
           ],
           [
             "Nov 10",
             7895565.0
           ],
           [
+            "Nov 11",
+            8197047.0
+          ],
+          [
+            "Nov 12",
+            8058872.0
+          ],
+          [
             "Nov 13",
             7974196.0
+          ],
+          [
+            "Nov 14",
+            7162474.0
+          ],
+          [
+            "Nov 15",
+            7398306.0
           ],
           [
             "Nov 16",
             7807393.0
           ],
           [
+            "Nov 17",
+            7399293.0
+          ],
+          [
+            "Nov 18",
+            7292556.0
+          ],
+          [
             "Nov 19",
             7196379.0
+          ],
+          [
+            "Nov 20",
+            6936225.0
+          ],
+          [
+            "Nov 21",
+            6739178.0
           ],
           [
             "Nov 22",
             6837927.0
           ],
           [
+            "Nov 23",
+            7161565.0
+          ],
+          [
+            "Nov 24",
+            7162382.0
+          ],
+          [
             "Nov 25",
             6856666.0
+          ],
+          [
+            "Nov 26",
+            6951993.0
+          ],
+          [
+            "Nov 27",
+            6904713.0
           ],
           [
             "Nov 28",
@@ -2490,12 +2791,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -1.517247355686402,
         "availabilityGauge": {
           "count": 2,
           "total": 4
-        },
-        "peerLabel": "Smart-contract platforms"
+        }
       }
     },
     {
@@ -2504,24 +2803,24 @@
       "peer": "Platforms",
       "chain": null,
       "market": {
-        "market_cap": 1093347233,
-        "total_volume": 75000604,
-        "circulating_supply": 1714485318.9318128,
-        "total_supply": 1714490168.1099098,
+        "market_cap": 1104826511,
+        "total_volume": 75558543,
+        "circulating_supply": 1714490168.1099098,
+        "total_supply": 1714500887.3457036,
         "max_supply": 2100000000.0,
-        "ath_change_percentage": -98.84008,
-        "current_price": 0.637712,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -32.7323
+        "ath_change_percentage": -98.82791,
+        "current_price": 0.644405,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -32.5716
       },
-      "turnover": 6.859724133037615,
-      "tradingActivity": 6.859724133037615,
+      "turnover": 6.838950934623256,
+      "tradingActivity": 6.838950934623256,
       "coverage": 2,
       "dataAvailable": 2,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -2539,23 +2838,23 @@
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
-          "asOf": "2026-11-27T18:00:00-06:00",
-          "ageHours": 58.06158312916667,
-          "stale": true,
+          "asOf": "2026-11-28T18:00:00-06:00",
+          "ageHours": 35.03156686777778,
+          "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.637712,
-        "change30d": -32.7323,
-        "athDistance": -98.84008,
-        "asOf": "2026-11-30T09:52:56.000Z",
-        "circulating": 1714485318.9318128,
+        "usd": 0.644405,
+        "change30d": -32.5716,
+        "athDistance": -98.82791,
+        "asOf": "2026-11-30T11:00:43.000Z",
+        "circulating": 1714490168.1099098,
         "source": "https://www.coingecko.com/en/coins/polkadot"
       },
       "gapObservations": [],
@@ -2709,16 +3008,12 @@
         ]
       },
       "revenue": {
-        "current": 11.0,
-        "asOf": "2026-11-27T18:00:00-06:00",
-        "fresh": false,
-        "change7d": null,
+        "current": 51.0,
+        "asOf": "2026-11-28T18:00:00-06:00",
+        "fresh": true,
+        "change7d": 326.8656716417911,
         "change30d": null,
         "history": [
-          [
-            "Oct 28",
-            0.0
-          ],
           [
             "Oct 29",
             0.0
@@ -2838,52 +3133,135 @@
           [
             "Nov 27",
             11.0
+          ],
+          [
+            "Nov 28",
+            51.0
           ]
         ]
       },
       "visual": {
         "sparklineMetric": "fees",
-        "sparklineLabel": "Fees",
         "sparkline": [
           [
             "Oct 29",
             0.11
           ],
           [
+            "Oct 30",
+            0.02
+          ],
+          [
+            "Oct 31",
+            0.0
+          ],
+          [
             "Nov 01",
             0.03
+          ],
+          [
+            "Nov 02",
+            0.0
+          ],
+          [
+            "Nov 03",
+            0.02
           ],
           [
             "Nov 04",
             0.11
           ],
           [
+            "Nov 05",
+            0.07
+          ],
+          [
+            "Nov 06",
+            0.01
+          ],
+          [
             "Nov 07",
             0.04
+          ],
+          [
+            "Nov 08",
+            1.05
+          ],
+          [
+            "Nov 09",
+            0.23
           ],
           [
             "Nov 10",
             0.0
           ],
           [
+            "Nov 11",
+            0.04
+          ],
+          [
+            "Nov 12",
+            0.03
+          ],
+          [
             "Nov 13",
             0.04
+          ],
+          [
+            "Nov 14",
+            0.01
+          ],
+          [
+            "Nov 15",
+            0.19
           ],
           [
             "Nov 16",
             0.25
           ],
           [
+            "Nov 17",
+            0.01
+          ],
+          [
+            "Nov 18",
+            16.0
+          ],
+          [
             "Nov 19",
             22.0
+          ],
+          [
+            "Nov 20",
+            18.0
+          ],
+          [
+            "Nov 21",
+            11.0
           ],
           [
             "Nov 22",
             146.0
           ],
           [
+            "Nov 23",
+            12.0
+          ],
+          [
+            "Nov 24",
+            21.0
+          ],
+          [
             "Nov 25",
             24.0
+          ],
+          [
+            "Nov 26",
+            21.0
+          ],
+          [
+            "Nov 27",
+            11.0
           ],
           [
             "Nov 28",
@@ -2891,12 +3269,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 324.01779095626387,
         "availabilityGauge": {
           "count": 2,
           "total": 4
-        },
-        "peerLabel": "Smart-contract platforms"
+        }
       }
     },
     {
@@ -2905,24 +3281,24 @@
       "peer": "AI & compute",
       "chain": null,
       "market": {
-        "market_cap": 20485050,
-        "total_volume": 850355,
+        "market_cap": 20537859,
+        "total_volume": 850078,
         "circulating_supply": 100000000000.0,
         "total_supply": 100000000000.0,
         "max_supply": 100000000000.0,
-        "ath_change_percentage": -82.94253,
-        "current_price": 0.00020485,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -29.1295
+        "ath_change_percentage": -82.89856,
+        "current_price": 0.00020538,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -28.604
       },
-      "turnover": 4.151100436659905,
-      "tradingActivity": 4.151100436659905,
+      "turnover": 4.1390779827634425,
+      "tradingActivity": 4.1390779827634425,
       "coverage": 2,
       "dataAvailable": 2,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -2940,22 +3316,22 @@
         },
         "fees": {
           "asOf": "2026-11-27T18:00:00-06:00",
-          "ageHours": 58.06158312916667,
+          "ageHours": 59.03156686777778,
           "stale": true,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-27T18:00:00-06:00",
-          "ageHours": 58.06158312916667,
+          "ageHours": 59.03156686777778,
           "stale": true,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.00020485,
-        "change30d": -29.1295,
-        "athDistance": -82.94253,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.00020538,
+        "change30d": -28.604,
+        "athDistance": -82.89856,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 100000000000.0,
         "source": "https://www.coingecko.com/en/coins/bankercoin-2"
       },
@@ -3244,47 +3620,126 @@
       },
       "visual": {
         "sparklineMetric": "fees",
-        "sparklineLabel": "Fees",
         "sparkline": [
           [
             "Oct 28",
             32314.0
           ],
           [
+            "Oct 29",
+            2592.0
+          ],
+          [
+            "Oct 30",
+            10275.0
+          ],
+          [
             "Oct 31",
             4075.0
+          ],
+          [
+            "Nov 01",
+            34796.0
+          ],
+          [
+            "Nov 02",
+            2468.0
           ],
           [
             "Nov 03",
             23253.0
           ],
           [
+            "Nov 04",
+            5114.0
+          ],
+          [
+            "Nov 05",
+            2572.0
+          ],
+          [
             "Nov 06",
             1781.0
+          ],
+          [
+            "Nov 07",
+            2294.0
+          ],
+          [
+            "Nov 08",
+            16249.0
           ],
           [
             "Nov 09",
             2435.0
           ],
           [
+            "Nov 10",
+            3092.0
+          ],
+          [
+            "Nov 11",
+            8063.0
+          ],
+          [
             "Nov 12",
             2157.0
+          ],
+          [
+            "Nov 13",
+            2079.0
+          ],
+          [
+            "Nov 14",
+            4869.0
           ],
           [
             "Nov 15",
             7931.0
           ],
           [
+            "Nov 16",
+            3545.0
+          ],
+          [
+            "Nov 17",
+            1855.0
+          ],
+          [
             "Nov 18",
             35945.0
+          ],
+          [
+            "Nov 19",
+            2364.0
+          ],
+          [
+            "Nov 20",
+            2701.0
           ],
           [
             "Nov 21",
             4638.0
           ],
           [
+            "Nov 22",
+            2862.0
+          ],
+          [
+            "Nov 23",
+            3460.0
+          ],
+          [
             "Nov 24",
             13736.0
+          ],
+          [
+            "Nov 25",
+            1364.0
+          ],
+          [
+            "Nov 26",
+            1240.0
           ],
           [
             "Nov 27",
@@ -3292,12 +3747,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-27T18:00:00-06:00",
-        "change7d": null,
         "availabilityGauge": {
           "count": 2,
           "total": 4
-        },
-        "peerLabel": "AI & compute"
+        }
       }
     },
     {
@@ -3306,24 +3759,24 @@
       "peer": "AI & compute",
       "chain": null,
       "market": {
-        "market_cap": 2148467800,
-        "total_volume": 104495965,
+        "market_cap": 2161408224,
+        "total_volume": 103334892,
         "circulating_supply": 11733079.376417076,
         "total_supply": 11733079.376417076,
         "max_supply": 21000000.0,
-        "ath_change_percentage": -75.83015,
-        "current_price": 183.11,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -21.9579
+        "ath_change_percentage": -75.68457,
+        "current_price": 184.21,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -21.6225
       },
-      "turnover": 4.863743594388522,
-      "tradingActivity": 4.863743594388522,
+      "turnover": 4.780905839655027,
+      "tradingActivity": 4.780905839655027,
       "coverage": 0,
       "dataAvailable": 0,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -3353,10 +3806,10 @@
         }
       },
       "priceContext": {
-        "usd": 183.11,
-        "change30d": -21.9579,
-        "athDistance": -75.83015,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 184.21,
+        "change30d": -21.6225,
+        "athDistance": -75.68457,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 11733079.376417076,
         "source": "https://www.coingecko.com/en/coins/bittensor"
       },
@@ -3395,15 +3848,12 @@
       },
       "visual": {
         "sparklineMetric": null,
-        "sparklineLabel": null,
         "sparkline": [],
         "sourceAsOf": null,
-        "change7d": null,
         "availabilityGauge": {
           "count": 0,
           "total": 4
-        },
-        "peerLabel": "AI & compute"
+        }
       }
     },
     {
@@ -3412,24 +3862,24 @@
       "peer": "Tokenization & interop",
       "chain": null,
       "market": {
-        "market_cap": 1332083446,
-        "total_volume": 69090192,
+        "market_cap": 1342836381,
+        "total_volume": 69040646,
         "circulating_supply": 4869330647.0,
         "total_supply": 10000000000.0,
         "max_supply": 10000000000.0,
-        "ath_change_percentage": -87.21747,
-        "current_price": 0.273566,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -32.8722
+        "ath_change_percentage": -87.11429,
+        "current_price": 0.275774,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -32.4513
       },
-      "turnover": 5.1866264240025695,
-      "tradingActivity": 5.1866264240025695,
+      "turnover": 5.141404193159107,
+      "tradingActivity": 5.141404193159107,
       "coverage": 2,
       "dataAvailable": 2,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -3447,22 +3897,22 @@
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.273566,
-        "change30d": -32.8722,
-        "athDistance": -87.21747,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.275774,
+        "change30d": -32.4513,
+        "athDistance": -87.11429,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 4869330647.0,
         "source": "https://www.coingecko.com/en/coins/ondo-finance"
       },
@@ -3751,47 +4201,126 @@
       },
       "visual": {
         "sparklineMetric": "fees",
-        "sparklineLabel": "Fees",
         "sparkline": [
           [
             "Oct 29",
             298044.0
           ],
           [
+            "Oct 30",
+            231657.0
+          ],
+          [
+            "Oct 31",
+            231680.0
+          ],
+          [
             "Nov 01",
             293222.0
+          ],
+          [
+            "Nov 02",
+            255201.0
+          ],
+          [
+            "Nov 03",
+            258862.0
           ],
           [
             "Nov 04",
             249818.0
           ],
           [
+            "Nov 05",
+            253652.0
+          ],
+          [
+            "Nov 06",
+            216895.0
+          ],
+          [
             "Nov 07",
             216634.0
+          ],
+          [
+            "Nov 08",
+            306349.0
+          ],
+          [
+            "Nov 09",
+            245608.0
           ],
           [
             "Nov 10",
             243576.0
           ],
           [
+            "Nov 11",
+            239938.0
+          ],
+          [
+            "Nov 12",
+            241847.0
+          ],
+          [
             "Nov 13",
             213518.0
+          ],
+          [
+            "Nov 14",
+            213512.0
+          ],
+          [
+            "Nov 15",
+            305779.0
           ],
           [
             "Nov 16",
             277565.0
           ],
           [
+            "Nov 17",
+            270399.0
+          ],
+          [
+            "Nov 18",
+            268661.0
+          ],
+          [
             "Nov 19",
             271810.0
+          ],
+          [
+            "Nov 20",
+            239697.0
+          ],
+          [
+            "Nov 21",
+            239825.0
           ],
           [
             "Nov 22",
             335540.0
           ],
           [
+            "Nov 23",
+            266518.0
+          ],
+          [
+            "Nov 24",
+            272279.0
+          ],
+          [
             "Nov 25",
             239550.0
+          ],
+          [
+            "Nov 26",
+            304378.0
+          ],
+          [
+            "Nov 27",
+            239644.0
           ],
           [
             "Nov 28",
@@ -3799,12 +4328,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 1.2705631956689833,
         "availabilityGauge": {
           "count": 2,
           "total": 4
-        },
-        "peerLabel": "Tokenization & interop"
+        }
       }
     },
     {
@@ -3813,80 +4340,76 @@
       "peer": "Payments",
       "chain": "Algorand",
       "market": {
-        "market_cap": 703286809,
-        "total_volume": 18329998,
+        "market_cap": 709941377,
+        "total_volume": 18091490,
         "circulating_supply": 9083729072.138407,
-        "total_supply": 9083745941.527485,
+        "total_supply": 9083760074.20333,
         "max_supply": 10000000000.0,
-        "ath_change_percentage": -97.82591,
-        "current_price": 0.077423,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -18.3163
+        "ath_change_percentage": -97.80534,
+        "current_price": 0.078155,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -17.7774
       },
-      "turnover": 2.6063332577022638,
-      "tradingActivity": 2.6063332577022638,
+      "turnover": 2.5483075907547788,
+      "tradingActivity": 2.5483075907547788,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.077423,
-        "change30d": -18.3163,
-        "athDistance": -97.82591,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.078155,
+        "change30d": -17.7774,
+        "athDistance": -97.80534,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 9083729072.138407,
         "source": "https://www.coingecko.com/en/coins/algorand"
       },
       "gapObservations": [
         {
           "metric": "stables",
-          "label": "Stablecoin USD value",
           "change30d": 31.69271492035046,
-          "priceChange30d": -18.3163,
+          "priceChange30d": -17.7774,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Stablecoin USD value up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://stablecoins.llama.fi/stablecoincharts/Algorand",
           "priceSource": "https://www.coingecko.com/en/coins/algorand"
         },
         {
           "metric": "fees",
-          "label": "Fees paid",
           "change30d": 270.81425891181993,
-          "priceChange30d": -18.3163,
+          "priceChange30d": -17.7774,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Fees paid up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://api.llama.fi/summary/fees/algorand?dataType=dailyFees",
           "priceSource": "https://www.coingecko.com/en/coins/algorand"
         }
@@ -4425,47 +4948,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             29163067.0
           ],
           [
+            "Oct 30",
+            30008761.0
+          ],
+          [
+            "Oct 31",
+            29871066.0
+          ],
+          [
             "Nov 01",
             29445273.0
+          ],
+          [
+            "Nov 02",
+            28808121.0
+          ],
+          [
+            "Nov 03",
+            28915551.0
           ],
           [
             "Nov 04",
             30910920.0
           ],
           [
+            "Nov 05",
+            28989228.0
+          ],
+          [
+            "Nov 06",
+            30045835.0
+          ],
+          [
             "Nov 07",
             29691334.0
+          ],
+          [
+            "Nov 08",
+            28865587.0
+          ],
+          [
+            "Nov 09",
+            28907555.0
           ],
           [
             "Nov 10",
             28346556.0
           ],
           [
+            "Nov 11",
+            28102791.0
+          ],
+          [
+            "Nov 12",
+            27731925.0
+          ],
+          [
             "Nov 13",
             27021297.0
+          ],
+          [
+            "Nov 14",
+            24733834.0
+          ],
+          [
+            "Nov 15",
+            25252599.0
           ],
           [
             "Nov 16",
             25197361.0
           ],
           [
+            "Nov 17",
+            25174308.0
+          ],
+          [
+            "Nov 18",
+            23918989.0
+          ],
+          [
             "Nov 19",
             24139100.0
+          ],
+          [
+            "Nov 20",
+            23408335.0
+          ],
+          [
+            "Nov 21",
+            23630149.0
           ],
           [
             "Nov 22",
             23805045.0
           ],
           [
+            "Nov 23",
+            25382034.0
+          ],
+          [
+            "Nov 24",
+            24619695.0
+          ],
+          [
             "Nov 25",
             24679308.0
+          ],
+          [
+            "Nov 26",
+            25541263.0
+          ],
+          [
+            "Nov 27",
+            25332909.0
           ],
           [
             "Nov 28",
@@ -4473,12 +5075,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 3.6576409230428375,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Payments"
+        }
       }
     },
     {
@@ -4487,69 +5087,67 @@
       "peer": "Platforms",
       "chain": "Sui",
       "market": {
-        "market_cap": 2702306727,
-        "total_volume": 216563740,
+        "market_cap": 2725984727,
+        "total_volume": 213172689,
         "circulating_supply": 4139043544.1303763,
         "total_supply": 10000000000.0,
         "max_supply": 10000000000.0,
-        "ath_change_percentage": -87.78876,
-        "current_price": 0.652882,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -26.786
+        "ath_change_percentage": -87.68177,
+        "current_price": 0.658603,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -26.5724
       },
-      "turnover": 8.014032523999264,
-      "tradingActivity": 8.014032523999264,
+      "turnover": 7.820025067954095,
+      "tradingActivity": 7.820025067954095,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-27T18:00:00-06:00",
-          "ageHours": 58.06158312916667,
+          "ageHours": 59.03156686777778,
           "stale": true,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-27T18:00:00-06:00",
-          "ageHours": 58.06158312916667,
+          "ageHours": 59.03156686777778,
           "stale": true,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.652882,
-        "change30d": -26.786,
-        "athDistance": -87.78876,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.658603,
+        "change30d": -26.5724,
+        "athDistance": -87.68177,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 4139043544.1303763,
         "source": "https://www.coingecko.com/en/coins/sui"
       },
       "gapObservations": [
         {
           "metric": "stables",
-          "label": "Stablecoin USD value",
           "change30d": 45.94670809552983,
-          "priceChange30d": -26.786,
+          "priceChange30d": -26.5724,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Stablecoin USD value up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://stablecoins.llama.fi/stablecoincharts/Sui",
           "priceSource": "https://www.coingecko.com/en/coins/sui"
         }
@@ -5088,47 +5686,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             452343535.0
           ],
           [
+            "Oct 30",
+            465369878.0
+          ],
+          [
+            "Oct 31",
+            463266695.0
+          ],
+          [
             "Nov 01",
             460133564.0
+          ],
+          [
+            "Nov 02",
+            451771030.0
+          ],
+          [
+            "Nov 03",
+            455444677.0
           ],
           [
             "Nov 04",
             468055367.0
           ],
           [
+            "Nov 05",
+            438008652.0
+          ],
+          [
+            "Nov 06",
+            440978818.0
+          ],
+          [
             "Nov 07",
             439278621.0
+          ],
+          [
+            "Nov 08",
+            431771447.0
+          ],
+          [
+            "Nov 09",
+            436060791.0
           ],
           [
             "Nov 10",
             426209420.0
           ],
           [
+            "Nov 11",
+            412900059.0
+          ],
+          [
+            "Nov 12",
+            404810913.0
+          ],
+          [
             "Nov 13",
             398018814.0
+          ],
+          [
+            "Nov 14",
+            364000388.0
+          ],
+          [
+            "Nov 15",
+            373018882.0
           ],
           [
             "Nov 16",
             367941369.0
           ],
           [
+            "Nov 17",
+            369726682.0
+          ],
+          [
+            "Nov 18",
+            353691106.0
+          ],
+          [
             "Nov 19",
             344374894.0
+          ],
+          [
+            "Nov 20",
+            332381860.0
+          ],
+          [
+            "Nov 21",
+            334814834.0
           ],
           [
             "Nov 22",
             341900634.0
           ],
           [
+            "Nov 23",
+            348653291.0
+          ],
+          [
+            "Nov 24",
+            340424257.0
+          ],
+          [
             "Nov 25",
             366605102.0
+          ],
+          [
+            "Nov 26",
+            385108834.0
+          ],
+          [
+            "Nov 27",
+            410095704.0
           ],
           [
             "Nov 28",
@@ -5136,12 +5813,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 20.18558353361368,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Smart-contract platforms"
+        }
       }
     },
     {
@@ -5150,24 +5825,24 @@
       "peer": "AI & compute",
       "chain": null,
       "market": {
-        "market_cap": 714460475,
-        "total_volume": 17642897,
+        "market_cap": 717810968,
+        "total_volume": 18034708,
         "circulating_supply": 556872170.7421163,
         "total_supply": 562752154.4199544,
         "max_supply": 644168762.0,
-        "ath_change_percentage": -90.52074,
-        "current_price": 1.28,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -17.7185
+        "ath_change_percentage": -90.47629,
+        "current_price": 1.29,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -17.6069
       },
-      "turnover": 2.4694014039055134,
-      "tradingActivity": 2.4694014039055134,
+      "turnover": 2.5124592412190614,
+      "tradingActivity": 2.5124592412190614,
       "coverage": 0,
       "dataAvailable": 0,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -5197,10 +5872,10 @@
         }
       },
       "priceContext": {
-        "usd": 1.28,
-        "change30d": -17.7185,
-        "athDistance": -90.52074,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 1.29,
+        "change30d": -17.6069,
+        "athDistance": -90.47629,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 556872170.7421163,
         "source": "https://www.coingecko.com/en/coins/render-token"
       },
@@ -5239,15 +5914,12 @@
       },
       "visual": {
         "sparklineMetric": null,
-        "sparklineLabel": null,
         "sparkline": [],
         "sourceAsOf": null,
-        "change7d": null,
         "availabilityGauge": {
           "count": 0,
           "total": 4
-        },
-        "peerLabel": "AI & compute"
+        }
       }
     },
     {
@@ -5256,24 +5928,24 @@
       "peer": "Tokenization & interop",
       "chain": null,
       "market": {
-        "market_cap": 38677908,
-        "total_volume": 3352731,
-        "circulating_supply": 1258635574.058985,
-        "total_supply": 1261774586.04985,
+        "market_cap": 38994561,
+        "total_volume": 3202367,
+        "circulating_supply": 1258642910.793163,
+        "total_supply": 1261778979.9122,
         "max_supply": null,
-        "ath_change_percentage": -98.83771,
-        "current_price": 0.03073003,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -33.1113
+        "ath_change_percentage": -98.8282,
+        "current_price": 0.03098143,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -32.458
       },
-      "turnover": 8.668335939989309,
-      "tradingActivity": 8.668335939989309,
+      "turnover": 8.212342741850588,
+      "tradingActivity": 8.212342741850588,
       "coverage": 0,
       "dataAvailable": 0,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -5303,11 +5975,11 @@
         }
       },
       "priceContext": {
-        "usd": 0.03073003,
-        "change30d": -33.1113,
-        "athDistance": -98.83771,
-        "asOf": "2026-11-30T09:52:56.000Z",
-        "circulating": 1258635574.058985,
+        "usd": 0.03098143,
+        "change30d": -32.458,
+        "athDistance": -98.8282,
+        "asOf": "2026-11-30T11:00:43.000Z",
+        "circulating": 1258642910.793163,
         "source": "https://www.coingecko.com/en/coins/axelar"
       },
       "gapObservations": [],
@@ -5345,15 +6017,12 @@
       },
       "visual": {
         "sparklineMetric": null,
-        "sparklineLabel": null,
         "sparkline": [],
         "sourceAsOf": null,
-        "change7d": null,
         "availabilityGauge": {
           "count": 0,
           "total": 4
-        },
-        "peerLabel": "Tokenization & interop"
+        }
       }
     },
     {
@@ -5362,58 +6031,58 @@
       "peer": "Platforms",
       "chain": "Near",
       "market": {
-        "market_cap": 3933144411,
-        "total_volume": 369060268,
-        "circulating_supply": 1313084954.0,
-        "total_supply": 1313085000.0,
+        "market_cap": 3946519794,
+        "total_volume": 359927378,
+        "circulating_supply": 1313084958.0,
+        "total_supply": 1313084950.0,
         "max_supply": null,
-        "ath_change_percentage": -85.34432,
-        "current_price": 3.0,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -30.7178
+        "ath_change_percentage": -85.29448,
+        "current_price": 3.01,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -30.3151
       },
-      "turnover": 9.383338861594623,
-      "tradingActivity": 9.383338861594623,
+      "turnover": 9.120120936608686,
+      "tradingActivity": 9.120120936608686,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 3.0,
-        "change30d": -30.7178,
-        "athDistance": -85.34432,
-        "asOf": "2026-11-30T09:52:56.000Z",
-        "circulating": 1313084954.0,
+        "usd": 3.01,
+        "change30d": -30.3151,
+        "athDistance": -85.29448,
+        "asOf": "2026-11-30T11:00:43.000Z",
+        "circulating": 1313084958.0,
         "source": "https://www.coingecko.com/en/coins/near"
       },
       "gapObservations": [],
@@ -5951,47 +6620,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             185937504.0
           ],
           [
+            "Oct 30",
+            197473852.0
+          ],
+          [
+            "Oct 31",
+            201698869.0
+          ],
+          [
             "Nov 01",
             195416230.0
+          ],
+          [
+            "Nov 02",
+            178319326.0
+          ],
+          [
+            "Nov 03",
+            180105702.0
           ],
           [
             "Nov 04",
             187460483.0
           ],
           [
+            "Nov 05",
+            172956530.0
+          ],
+          [
+            "Nov 06",
+            176426962.0
+          ],
+          [
             "Nov 07",
             175085497.0
+          ],
+          [
+            "Nov 08",
+            169533907.0
+          ],
+          [
+            "Nov 09",
+            170293773.0
           ],
           [
             "Nov 10",
             169314335.0
           ],
           [
+            "Nov 11",
+            167820413.0
+          ],
+          [
+            "Nov 12",
+            159150965.0
+          ],
+          [
             "Nov 13",
             160873532.0
+          ],
+          [
+            "Nov 14",
+            142682003.0
+          ],
+          [
+            "Nov 15",
+            149388319.0
           ],
           [
             "Nov 16",
             147628328.0
           ],
           [
+            "Nov 17",
+            157746012.0
+          ],
+          [
+            "Nov 18",
+            153764341.0
+          ],
+          [
             "Nov 19",
             150933433.0
+          ],
+          [
+            "Nov 20",
+            130318854.0
+          ],
+          [
+            "Nov 21",
+            133026989.0
           ],
           [
             "Nov 22",
             136861188.0
           ],
           [
+            "Nov 23",
+            138276642.0
+          ],
+          [
+            "Nov 24",
+            132593606.0
+          ],
+          [
             "Nov 25",
             140859875.0
+          ],
+          [
+            "Nov 26",
+            139747934.0
+          ],
+          [
+            "Nov 27",
+            139586966.0
           ],
           [
             "Nov 28",
@@ -5999,12 +6747,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 2.017907057942958,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Smart-contract platforms"
+        }
       }
     },
     {
@@ -6013,58 +6759,58 @@
       "peer": "Platforms",
       "chain": "Solana",
       "market": {
-        "market_cap": 42290959774,
-        "total_volume": 2201788763,
-        "circulating_supply": 592540613.9861928,
-        "total_supply": 638468162.4505343,
+        "market_cap": 42475411986,
+        "total_volume": 2196285799,
+        "circulating_supply": 592540614.5673778,
+        "total_supply": 638468144.0604395,
         "max_supply": null,
-        "ath_change_percentage": -75.66675,
-        "current_price": 71.37,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -25.0558
+        "ath_change_percentage": -75.56062,
+        "current_price": 71.68,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -24.8516
       },
-      "turnover": 5.206287052283062,
-      "tradingActivity": 5.206287052283062,
+      "turnover": 5.170722769502274,
+      "tradingActivity": 5.170722769502274,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 71.37,
-        "change30d": -25.0558,
-        "athDistance": -75.66675,
-        "asOf": "2026-11-30T09:52:56.000Z",
-        "circulating": 592540613.9861928,
+        "usd": 71.68,
+        "change30d": -24.8516,
+        "athDistance": -75.56062,
+        "asOf": "2026-11-30T11:00:43.000Z",
+        "circulating": 592540614.5673778,
         "source": "https://www.coingecko.com/en/coins/solana"
       },
       "gapObservations": [],
@@ -6602,47 +7348,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             5343462400.0
           ],
           [
+            "Oct 30",
+            5451006353.0
+          ],
+          [
+            "Oct 31",
+            5409633258.0
+          ],
+          [
             "Nov 01",
             5462205197.0
+          ],
+          [
+            "Nov 02",
+            5403764724.0
+          ],
+          [
+            "Nov 03",
+            5386729096.0
           ],
           [
             "Nov 04",
             5533860075.0
           ],
           [
+            "Nov 05",
+            5260256983.0
+          ],
+          [
+            "Nov 06",
+            5225773566.0
+          ],
+          [
             "Nov 07",
             5181957044.0
+          ],
+          [
+            "Nov 08",
+            5094629624.0
+          ],
+          [
+            "Nov 09",
+            5053655573.0
           ],
           [
             "Nov 10",
             5029553547.0
           ],
           [
+            "Nov 11",
+            5035755485.0
+          ],
+          [
+            "Nov 12",
+            4999238530.0
+          ],
+          [
             "Nov 13",
             4852812176.0
+          ],
+          [
+            "Nov 14",
+            4623139657.0
+          ],
+          [
+            "Nov 15",
+            4685268757.0
           ],
           [
             "Nov 16",
             4708934090.0
           ],
           [
+            "Nov 17",
+            4798097699.0
+          ],
+          [
+            "Nov 18",
+            4712691622.0
+          ],
+          [
             "Nov 19",
             4711002707.0
+          ],
+          [
+            "Nov 20",
+            4549711530.0
+          ],
+          [
+            "Nov 21",
+            4595209180.0
           ],
           [
             "Nov 22",
             4617460710.0
           ],
           [
+            "Nov 23",
+            4634693799.0
+          ],
+          [
+            "Nov 24",
+            4521957343.0
+          ],
+          [
             "Nov 25",
             4581417778.0
+          ],
+          [
+            "Nov 26",
+            4627855068.0
+          ],
+          [
+            "Nov 27",
+            4611531778.0
           ],
           [
             "Nov 28",
@@ -6650,12 +7475,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -1.0927035099629556,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Smart-contract platforms"
+        }
       }
     },
     {
@@ -6664,42 +7487,42 @@
       "peer": "Tokenization & interop",
       "chain": "Flare",
       "market": {
-        "market_cap": 432037364,
-        "total_volume": 2105887,
+        "market_cap": 433415742,
+        "total_volume": 2074804,
         "circulating_supply": 87965649824.95898,
-        "total_supply": 107052393937.0918,
+        "total_supply": 107050961912.55139,
         "max_supply": null,
-        "ath_change_percentage": -96.7273,
-        "current_price": 0.00491143,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -18.2768
+        "ath_change_percentage": -96.71686,
+        "current_price": 0.0049271,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -18.1203
       },
-      "turnover": 0.48743168426516,
-      "tradingActivity": 0.48743168426516,
+      "turnover": 0.47870988497690514,
+      "tradingActivity": 0.47870988497690514,
       "coverage": 3,
       "dataAvailable": 3,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
@@ -6711,22 +7534,20 @@
         }
       },
       "priceContext": {
-        "usd": 0.00491143,
-        "change30d": -18.2768,
-        "athDistance": -96.7273,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.0049271,
+        "change30d": -18.1203,
+        "athDistance": -96.71686,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 87965649824.95898,
         "source": "https://www.coingecko.com/en/coins/flare-networks"
       },
       "gapObservations": [
         {
           "metric": "fees",
-          "label": "Fees paid",
           "change30d": 118.61251145737856,
-          "priceChange30d": -18.2768,
+          "priceChange30d": -18.1203,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Fees paid up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://api.llama.fi/summary/fees/flare?dataType=dailyFees",
           "priceSource": "https://www.coingecko.com/en/coins/flare-networks"
         }
@@ -7140,47 +7961,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             174126443.0
           ],
           [
+            "Oct 30",
+            175017887.0
+          ],
+          [
+            "Oct 31",
+            175151206.0
+          ],
+          [
             "Nov 01",
             176014901.0
+          ],
+          [
+            "Nov 02",
+            176519267.0
+          ],
+          [
+            "Nov 03",
+            179221796.0
           ],
           [
             "Nov 04",
             183711505.0
           ],
           [
+            "Nov 05",
+            170015423.0
+          ],
+          [
+            "Nov 06",
+            165969022.0
+          ],
+          [
             "Nov 07",
             164321397.0
+          ],
+          [
+            "Nov 08",
+            158572412.0
+          ],
+          [
+            "Nov 09",
+            155294195.0
           ],
           [
             "Nov 10",
             148531294.0
           ],
           [
+            "Nov 11",
+            148633190.0
+          ],
+          [
+            "Nov 12",
+            145525455.0
+          ],
+          [
             "Nov 13",
             141952347.0
+          ],
+          [
+            "Nov 14",
+            129159867.0
+          ],
+          [
+            "Nov 15",
+            135026221.0
           ],
           [
             "Nov 16",
             132969088.0
           ],
           [
+            "Nov 17",
+            136159000.0
+          ],
+          [
+            "Nov 18",
+            135125012.0
+          ],
+          [
             "Nov 19",
             133900000.0
+          ],
+          [
+            "Nov 20",
+            125915948.0
+          ],
+          [
+            "Nov 21",
+            128900095.0
           ],
           [
             "Nov 22",
             128112372.0
           ],
           [
+            "Nov 23",
+            130704539.0
+          ],
+          [
+            "Nov 24",
+            127002744.0
+          ],
+          [
             "Nov 25",
             129021225.0
+          ],
+          [
+            "Nov 26",
+            128155595.0
+          ],
+          [
+            "Nov 27",
+            128650196.0
           ],
           [
             "Nov 28",
@@ -7188,12 +8088,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -2.683153957334161,
         "availabilityGauge": {
           "count": 3,
           "total": 4
-        },
-        "peerLabel": "Tokenization & interop"
+        }
       }
     },
     {
@@ -7202,69 +8100,67 @@
       "peer": "DeFi & trading",
       "chain": "Hyperliquid L1",
       "market": {
-        "market_cap": 15772680273,
-        "total_volume": 1034642261,
+        "market_cap": 15785054994,
+        "total_volume": 1025167841,
         "circulating_supply": 237639829.81041062,
         "total_supply": 949771288.3504106,
         "max_supply": 1000000000.0,
-        "ath_change_percentage": -32.2476,
-        "current_price": 66.37,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -24.5176
+        "ath_change_percentage": -32.19444,
+        "current_price": 66.42,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -23.756
       },
-      "turnover": 6.559711114991167,
-      "tradingActivity": 6.559711114991167,
+      "turnover": 6.494547161157644,
+      "tradingActivity": 6.494547161157644,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 66.37,
-        "change30d": -24.5176,
-        "athDistance": -32.2476,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 66.42,
+        "change30d": -23.756,
+        "athDistance": -32.19444,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 237639829.81041062,
         "source": "https://www.coingecko.com/en/coins/hyperliquid"
       },
       "gapObservations": [
         {
           "metric": "fees",
-          "label": "Fees paid",
           "change30d": 11.965874386178799,
-          "priceChange30d": -24.5176,
+          "priceChange30d": -23.756,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Fees paid up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyFees",
           "priceSource": "https://www.coingecko.com/en/coins/hyperliquid"
         }
@@ -7803,47 +8699,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             2607626283.0
           ],
           [
+            "Oct 30",
+            2627176872.0
+          ],
+          [
+            "Oct 31",
+            2601368955.0
+          ],
+          [
             "Nov 01",
             2605712160.0
+          ],
+          [
+            "Nov 02",
+            2559595125.0
+          ],
+          [
+            "Nov 03",
+            2515710576.0
           ],
           [
             "Nov 04",
             2549385870.0
           ],
           [
+            "Nov 05",
+            2385486799.0
+          ],
+          [
+            "Nov 06",
+            2443341755.0
+          ],
+          [
             "Nov 07",
             2415982302.0
+          ],
+          [
+            "Nov 08",
+            2335832507.0
+          ],
+          [
+            "Nov 09",
+            2338458127.0
           ],
           [
             "Nov 10",
             2305247141.0
           ],
           [
+            "Nov 11",
+            2294865459.0
+          ],
+          [
+            "Nov 12",
+            2335420977.0
+          ],
+          [
             "Nov 13",
             2293426478.0
+          ],
+          [
+            "Nov 14",
+            2136783467.0
+          ],
+          [
+            "Nov 15",
+            2238364053.0
           ],
           [
             "Nov 16",
             2280784990.0
           ],
           [
+            "Nov 17",
+            2277950963.0
+          ],
+          [
+            "Nov 18",
+            2240468845.0
+          ],
+          [
             "Nov 19",
             2234708380.0
+          ],
+          [
+            "Nov 20",
+            2129035466.0
+          ],
+          [
+            "Nov 21",
+            2157378823.0
           ],
           [
             "Nov 22",
             2201689012.0
           ],
           [
+            "Nov 23",
+            2216101701.0
+          ],
+          [
+            "Nov 24",
+            2162969270.0
+          ],
+          [
             "Nov 25",
             2224856924.0
+          ],
+          [
+            "Nov 26",
+            2241107896.0
+          ],
+          [
+            "Nov 27",
+            2246813630.0
           ],
           [
             "Nov 28",
@@ -7851,12 +8826,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 3.6635846313765263,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "DeFi & trading"
+        }
       }
     },
     {
@@ -7865,24 +8838,24 @@
       "peer": "DeFi & trading",
       "chain": null,
       "market": {
-        "market_cap": 86240253,
-        "total_volume": 13449590,
-        "circulating_supply": 225256915.8613279,
+        "market_cap": 86660687,
+        "total_volume": 12788690,
+        "circulating_supply": 225256012.33308887,
         "total_supply": 2008752775.3277738,
         "max_supply": null,
-        "ath_change_percentage": -83.4759,
-        "current_price": 0.382853,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -38.4543
+        "ath_change_percentage": -83.39527,
+        "current_price": 0.384721,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -38.0631
       },
-      "turnover": 15.595489962210571,
-      "tradingActivity": 15.595489962210571,
+      "turnover": 14.757198959200496,
+      "tradingActivity": 14.757198959200496,
       "coverage": 2,
       "dataAvailable": 2,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
@@ -7900,23 +8873,23 @@
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.382853,
-        "change30d": -38.4543,
-        "athDistance": -83.4759,
-        "asOf": "2026-11-30T09:52:56.000Z",
-        "circulating": 225256915.8613279,
+        "usd": 0.384721,
+        "change30d": -38.0631,
+        "athDistance": -83.39527,
+        "asOf": "2026-11-30T11:00:43.000Z",
+        "circulating": 225256012.33308887,
         "source": "https://www.coingecko.com/en/coins/aerodrome-finance"
       },
       "gapObservations": [],
@@ -8001,15 +8974,15 @@
           ],
           [
             "Nov 12",
-            458470.34
+            458470.33999999997
           ],
           [
             "Nov 13",
-            432531.16
+            432531.16000000003
           ],
           [
             "Nov 14",
-            349698.66
+            349698.66000000003
           ],
           [
             "Nov 15",
@@ -8061,11 +9034,11 @@
           ],
           [
             "Nov 27",
-            204980.33
+            204980.33000000002
           ],
           [
             "Nov 28",
-            268587.84
+            268587.83999999997
           ]
         ]
       },
@@ -8204,60 +9177,137 @@
       },
       "visual": {
         "sparklineMetric": "fees",
-        "sparklineLabel": "Fees",
         "sparkline": [
           [
             "Oct 29",
             401274.74
           ],
           [
+            "Oct 30",
+            208898.86
+          ],
+          [
+            "Oct 31",
+            174182.39
+          ],
+          [
             "Nov 01",
             303837.0
+          ],
+          [
+            "Nov 02",
+            274285.15
+          ],
+          [
+            "Nov 03",
+            476352.48
           ],
           [
             "Nov 04",
             440632.83
           ],
           [
+            "Nov 05",
+            362945.46
+          ],
+          [
+            "Nov 06",
+            184909.88
+          ],
+          [
             "Nov 07",
             257327.65
+          ],
+          [
+            "Nov 08",
+            345834.51
+          ],
+          [
+            "Nov 09",
+            380187.68
           ],
           [
             "Nov 10",
             332900.94
           ],
           [
+            "Nov 11",
+            332883.78
+          ],
+          [
+            "Nov 12",
+            458470.33999999997
+          ],
+          [
             "Nov 13",
-            432531.16
+            432531.16000000003
+          ],
+          [
+            "Nov 14",
+            349698.66000000003
+          ],
+          [
+            "Nov 15",
+            325011.61
           ],
           [
             "Nov 16",
             324225.0
           ],
           [
+            "Nov 17",
+            286244.98
+          ],
+          [
+            "Nov 18",
+            325595.47
+          ],
+          [
             "Nov 19",
             412703.93
+          ],
+          [
+            "Nov 20",
+            380987.99
+          ],
+          [
+            "Nov 21",
+            298407.07
           ],
           [
             "Nov 22",
             442761.21
           ],
           [
+            "Nov 23",
+            334328.51
+          ],
+          [
+            "Nov 24",
+            381368.97
+          ],
+          [
             "Nov 25",
             335807.62
           ],
           [
+            "Nov 26",
+            350456.79
+          ],
+          [
+            "Nov 27",
+            204980.33000000002
+          ],
+          [
             "Nov 28",
-            268587.84
+            268587.83999999997
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -1.482455169471908,
         "availabilityGauge": {
           "count": 2,
           "total": 4
-        },
-        "peerLabel": "DeFi & trading"
+        }
       }
     },
     {
@@ -8266,57 +9316,57 @@
       "peer": "Platforms",
       "chain": "Ethereum",
       "market": {
-        "market_cap": 201751583576,
-        "total_volume": 9131972176,
+        "market_cap": 203445084336,
+        "total_volume": 8943220212,
         "circulating_supply": 122265557.40508547,
         "total_supply": 122265557.40508547,
         "max_supply": null,
-        "ath_change_percentage": -66.6378,
-        "current_price": 1650.11,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -26.0432
+        "ath_change_percentage": -66.35776,
+        "current_price": 1663.96,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -25.7977
       },
-      "turnover": 4.52634473253588,
-      "tradingActivity": 4.52634473253588,
+      "turnover": 4.395889063227408,
+      "tradingActivity": 4.395889063227408,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 1650.11,
-        "change30d": -26.0432,
-        "athDistance": -66.6378,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 1663.96,
+        "change30d": -25.7977,
+        "athDistance": -66.35776,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 122265557.40508547,
         "source": "https://www.coingecko.com/en/coins/ethereum"
       },
@@ -8855,47 +9905,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             42655671381.0
           ],
           [
+            "Oct 30",
+            43255678293.0
+          ],
+          [
+            "Oct 31",
+            43415451803.0
+          ],
+          [
             "Nov 01",
             43488943844.0
+          ],
+          [
+            "Nov 02",
+            43306273972.0
+          ],
+          [
+            "Nov 03",
+            43476766903.0
           ],
           [
             "Nov 04",
             45582541717.0
           ],
           [
+            "Nov 05",
+            43019555054.0
+          ],
+          [
+            "Nov 06",
+            43011412798.0
+          ],
+          [
             "Nov 07",
             43020288545.0
+          ],
+          [
+            "Nov 08",
+            41837741284.0
+          ],
+          [
+            "Nov 09",
+            41632800386.0
           ],
           [
             "Nov 10",
             40494216578.0
           ],
           [
+            "Nov 11",
+            40862448121.0
+          ],
+          [
+            "Nov 12",
+            40143901339.0
+          ],
+          [
             "Nov 13",
             38813719940.0
+          ],
+          [
+            "Nov 14",
+            36790380823.0
+          ],
+          [
+            "Nov 15",
+            37552805462.0
           ],
           [
             "Nov 16",
             37430454973.0
           ],
           [
+            "Nov 17",
+            37386671786.0
+          ],
+          [
+            "Nov 18",
+            36833323134.0
+          ],
+          [
             "Nov 19",
             36352118720.0
+          ],
+          [
+            "Nov 20",
+            34681382353.0
+          ],
+          [
+            "Nov 21",
+            35670310317.0
           ],
           [
             "Nov 22",
             36497910050.0
           ],
           [
+            "Nov 23",
+            36270286116.0
+          ],
+          [
+            "Nov 24",
+            35954857962.0
+          ],
+          [
             "Nov 25",
             36457468160.0
+          ],
+          [
+            "Nov 26",
+            36572730021.0
+          ],
+          [
+            "Nov 27",
+            36358723280.0
           ],
           [
             "Nov 28",
@@ -8903,12 +10032,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 1.0102775607989445,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Smart-contract platforms"
+        }
       }
     },
     {
@@ -8917,36 +10044,36 @@
       "peer": "Tokenization & interop",
       "chain": "VeChain",
       "market": {
-        "market_cap": 394987677,
-        "total_volume": 3798326,
+        "market_cap": 399449292,
+        "total_volume": 3826302,
         "circulating_supply": 85985041177.0,
         "total_supply": 85985041177.0,
         "max_supply": 86712634466.0,
-        "ath_change_percentage": -98.36519,
-        "current_price": 0.00459368,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -20.9788
+        "ath_change_percentage": -98.34672,
+        "current_price": 0.00464557,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -21.3015
       },
-      "turnover": 0.9616315194562386,
-      "tradingActivity": 0.9616315194562386,
+      "turnover": 0.9578943001355977,
+      "tradingActivity": 0.9578943001355977,
       "coverage": 2,
       "dataAvailable": 2,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
@@ -8964,22 +10091,20 @@
         }
       },
       "priceContext": {
-        "usd": 0.00459368,
-        "change30d": -20.9788,
-        "athDistance": -98.36519,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.00464557,
+        "change30d": -21.3015,
+        "athDistance": -98.34672,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 85985041177.0,
         "source": "https://www.coingecko.com/en/coins/vechain"
       },
       "gapObservations": [
         {
           "metric": "stables",
-          "label": "Stablecoin USD value",
           "change30d": 5.302798982188306,
-          "priceChange30d": -20.9788,
+          "priceChange30d": -21.3015,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Stablecoin USD value up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://stablecoins.llama.fi/stablecoincharts/VeChain",
           "priceSource": "https://www.coingecko.com/en/coins/vechain"
         }
@@ -9268,47 +10393,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             318113.0
           ],
           [
+            "Oct 30",
+            334285.0
+          ],
+          [
+            "Oct 31",
+            330101.0
+          ],
+          [
             "Nov 01",
             320914.0
+          ],
+          [
+            "Nov 02",
+            317486.0
+          ],
+          [
+            "Nov 03",
+            321056.0
           ],
           [
             "Nov 04",
             330687.0
           ],
           [
+            "Nov 05",
+            305613.0
+          ],
+          [
+            "Nov 06",
+            305147.0
+          ],
+          [
             "Nov 07",
             294703.0
+          ],
+          [
+            "Nov 08",
+            282107.0
+          ],
+          [
+            "Nov 09",
+            286983.0
           ],
           [
             "Nov 10",
             244774.0
           ],
           [
+            "Nov 11",
+            243466.0
+          ],
+          [
+            "Nov 12",
+            241903.0
+          ],
+          [
             "Nov 13",
             236360.0
+          ],
+          [
+            "Nov 14",
+            221122.0
+          ],
+          [
+            "Nov 15",
+            204791.0
           ],
           [
             "Nov 16",
             224578.0
           ],
           [
+            "Nov 17",
+            229621.0
+          ],
+          [
+            "Nov 18",
+            225605.0
+          ],
+          [
             "Nov 19",
             218447.0
+          ],
+          [
+            "Nov 20",
+            208704.0
+          ],
+          [
+            "Nov 21",
+            214479.0
           ],
           [
             "Nov 22",
             212374.0
           ],
           [
+            "Nov 23",
+            213048.0
+          ],
+          [
+            "Nov 24",
+            222105.0
+          ],
+          [
             "Nov 25",
             232488.0
+          ],
+          [
+            "Nov 26",
+            233617.0
+          ],
+          [
+            "Nov 27",
+            237080.0
           ],
           [
             "Nov 28",
@@ -9316,12 +10520,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": 4.388774658591288,
         "availabilityGauge": {
           "count": 2,
           "total": 4
-        },
-        "peerLabel": "Tokenization & interop"
+        }
       }
     },
     {
@@ -9330,69 +10532,67 @@
       "peer": "Tokenization & interop",
       "chain": "XDC",
       "market": {
-        "market_cap": 496549601,
-        "total_volume": 6091585,
+        "market_cap": 496799996,
+        "total_volume": 6082987,
         "circulating_supply": 19946688440.0,
         "total_supply": 38065686425.1,
         "max_supply": null,
-        "ath_change_percentage": -87.08519,
-        "current_price": 0.02489384,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -19.3697
+        "ath_change_percentage": -87.07868,
+        "current_price": 0.02490639,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -20.5627
       },
-      "turnover": 1.2267827801557332,
-      "tradingActivity": 1.2267827801557332,
+      "turnover": 1.2244337860260368,
+      "tradingActivity": 1.2244337860260368,
       "coverage": 4,
       "dataAvailable": 4,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "stables": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 0.02489384,
-        "change30d": -19.3697,
-        "athDistance": -87.08519,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 0.02490639,
+        "change30d": -20.5627,
+        "athDistance": -87.07868,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 19946688440.0,
         "source": "https://www.coingecko.com/en/coins/xdce-crowd-sale"
       },
       "gapObservations": [
         {
           "metric": "stables",
-          "label": "Stablecoin USD value",
           "change30d": 77.36635683954401,
-          "priceChange30d": -19.3697,
+          "priceChange30d": -20.5627,
           "fundamentalAsOf": "2026-11-28T18:00:00-06:00",
-          "priceAsOf": "2026-11-30T09:52:56.000Z",
-          "observation": "Stablecoin USD value up while price fell; an observation, not a signal.",
+          "priceAsOf": "2026-11-30T11:00:43.000Z",
           "source": "https://stablecoins.llama.fi/stablecoincharts/XDC",
           "priceSource": "https://www.coingecko.com/en/coins/xdce-crowd-sale"
         }
@@ -9931,47 +11131,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             2077988.0
           ],
           [
+            "Oct 30",
+            2048085.0
+          ],
+          [
+            "Oct 31",
+            2048035.0
+          ],
+          [
             "Nov 01",
             2027254.0
+          ],
+          [
+            "Nov 02",
+            2020059.0
+          ],
+          [
+            "Nov 03",
+            2030764.0
           ],
           [
             "Nov 04",
             2052401.0
           ],
           [
+            "Nov 05",
+            1990429.0
+          ],
+          [
+            "Nov 06",
+            2033007.0
+          ],
+          [
             "Nov 07",
             1994536.0
+          ],
+          [
+            "Nov 08",
+            1967571.0
+          ],
+          [
+            "Nov 09",
+            1936489.0
           ],
           [
             "Nov 10",
             1954870.0
           ],
           [
+            "Nov 11",
+            1906797.0
+          ],
+          [
+            "Nov 12",
+            1914955.0
+          ],
+          [
             "Nov 13",
             1893215.0
+          ],
+          [
+            "Nov 14",
+            1826007.0
+          ],
+          [
+            "Nov 15",
+            1877235.0
           ],
           [
             "Nov 16",
             1927643.0
           ],
           [
+            "Nov 17",
+            1965092.0
+          ],
+          [
+            "Nov 18",
+            1931407.0
+          ],
+          [
             "Nov 19",
             1863494.0
+          ],
+          [
+            "Nov 20",
+            1799477.0
+          ],
+          [
+            "Nov 21",
+            1787342.0
           ],
           [
             "Nov 22",
             1762544.0
           ],
           [
+            "Nov 23",
+            1762087.0
+          ],
+          [
+            "Nov 24",
+            1749011.0
+          ],
+          [
             "Nov 25",
             1759341.0
+          ],
+          [
+            "Nov 26",
+            1753028.0
+          ],
+          [
+            "Nov 27",
+            1717231.0
           ],
           [
             "Nov 28",
@@ -9979,12 +11258,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -6.172965218743808,
         "availabilityGauge": {
           "count": 4,
           "total": 4
-        },
-        "peerLabel": "Tokenization & interop"
+        }
       }
     },
     {
@@ -9993,30 +11270,30 @@
       "peer": "Backdrop",
       "chain": "Bitcoin",
       "market": {
-        "market_cap": 1192543746892,
-        "total_volume": 25644868769,
+        "market_cap": 1199950609849,
+        "total_volume": 25539461895,
         "circulating_supply": 20117925.0,
         "total_supply": 20117925.0,
         "max_supply": 21000000.0,
-        "ath_change_percentage": -52.98404,
-        "current_price": 59278,
-        "last_updated": "2026-11-30T09:52:56.000Z",
-        "price_change_percentage_30d_in_currency": -22.9699
+        "ath_change_percentage": -52.69202,
+        "current_price": 59646,
+        "last_updated": "2026-11-30T11:00:43.000Z",
+        "price_change_percentage_30d_in_currency": -22.8953
       },
-      "turnover": 2.150434215586262,
-      "tradingActivity": 2.150434215586262,
+      "turnover": 2.128376091930471,
+      "tradingActivity": 2.128376091930471,
       "coverage": 3,
       "dataAvailable": 3,
       "metricFreshness": {
         "market": {
-          "asOf": "2026-11-30T09:52:56.000Z",
-          "ageHours": 0.17936090694444443,
+          "asOf": "2026-11-30T11:00:43.000Z",
+          "ageHours": 0.019622423333333337,
           "stale": false,
           "missing": false
         },
         "tvl": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
@@ -10028,22 +11305,22 @@
         },
         "fees": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         },
         "revenue": {
           "asOf": "2026-11-28T18:00:00-06:00",
-          "ageHours": 34.06158312916667,
+          "ageHours": 35.03156686777778,
           "stale": false,
           "missing": false
         }
       },
       "priceContext": {
-        "usd": 59278,
-        "change30d": -22.9699,
-        "athDistance": -52.98404,
-        "asOf": "2026-11-30T09:52:56.000Z",
+        "usd": 59646,
+        "change30d": -22.8953,
+        "athDistance": -52.69202,
+        "asOf": "2026-11-30T11:00:43.000Z",
         "circulating": 20117925.0,
         "source": "https://www.coingecko.com/en/coins/bitcoin"
       },
@@ -10457,47 +11734,126 @@
       },
       "visual": {
         "sparklineMetric": "tvl",
-        "sparklineLabel": "Value locked",
         "sparkline": [
           [
             "Oct 29",
             3859924224.0
           ],
           [
+            "Oct 30",
+            3877015656.0
+          ],
+          [
+            "Oct 31",
+            3902308429.0
+          ],
+          [
             "Nov 01",
             3925123943.0
+          ],
+          [
+            "Nov 02",
+            3859563863.0
+          ],
+          [
+            "Nov 03",
+            3884765769.0
           ],
           [
             "Nov 04",
             4028921840.0
           ],
           [
+            "Nov 05",
+            3787707275.0
+          ],
+          [
+            "Nov 06",
+            3797982090.0
+          ],
+          [
             "Nov 07",
             3793378830.0
+          ],
+          [
+            "Nov 08",
+            3760946214.0
+          ],
+          [
+            "Nov 09",
+            3770028310.0
           ],
           [
             "Nov 10",
             3692825910.0
           ],
           [
+            "Nov 11",
+            3708828693.0
+          ],
+          [
+            "Nov 12",
+            3571707446.0
+          ],
+          [
             "Nov 13",
             3431890899.0
+          ],
+          [
+            "Nov 14",
+            3167522364.0
+          ],
+          [
+            "Nov 15",
+            3287850320.0
           ],
           [
             "Nov 16",
             3256851243.0
           ],
           [
+            "Nov 17",
+            3267160271.0
+          ],
+          [
+            "Nov 18",
+            3177730117.0
+          ],
+          [
             "Nov 19",
             3123886892.0
+          ],
+          [
+            "Nov 20",
+            2968485056.0
+          ],
+          [
+            "Nov 21",
+            3016561671.0
           ],
           [
             "Nov 22",
             3055120082.0
           ],
           [
+            "Nov 23",
+            3057509721.0
+          ],
+          [
+            "Nov 24",
+            2904826839.0
+          ],
+          [
             "Nov 25",
             2261068225.0
+          ],
+          [
+            "Nov 26",
+            2247131125.0
+          ],
+          [
+            "Nov 27",
+            2223026745.0
           ],
           [
             "Nov 28",
@@ -10505,12 +11861,10 @@
           ]
         ],
         "sourceAsOf": "2026-11-28T18:00:00-06:00",
-        "change7d": -33.11742665843877,
         "availabilityGauge": {
           "count": 3,
           "total": 4
-        },
-        "peerLabel": "Backdrop"
+        }
       }
     }
   ],
@@ -10520,7 +11874,7 @@
         "value": "19",
         "value_classification": "Extreme Fear",
         "timestamp": "1795996800",
-        "time_until_update": "50787"
+        "time_until_update": "46687"
       },
       {
         "value": "11",
@@ -10975,367 +12329,133 @@
     ],
     "stablecoins": {
       "current": 282521203722.0,
-      "change30d": -5.488568834047358,
       "asOf": "2026-11-28T18:00:00-06:00",
+      "fresh": true,
+      "change7d": -0.5821315305131414,
+      "change30d": -5.488568834047358,
       "history": [
         [
-          1788220800,
-          300382842825.0
-        ],
-        [
-          1788307200,
-          300470768950.0
-        ],
-        [
-          1788393600,
-          300840152802.0
-        ],
-        [
-          1788480000,
-          301875325890.0
-        ],
-        [
-          1788566400,
-          302111588561.0
-        ],
-        [
-          1788652800,
-          302141105967.0
-        ],
-        [
-          1788739200,
-          302153891062.0
-        ],
-        [
-          1788825600,
-          302013414225.0
-        ],
-        [
-          1788912000,
-          302296562967.0
-        ],
-        [
-          1788998400,
-          302193167983.0
-        ],
-        [
-          1789084800,
-          301848039246.0
-        ],
-        [
-          1789171200,
-          302072070834.0
-        ],
-        [
-          1789257600,
-          302066956442.0
-        ],
-        [
-          1789344000,
-          301933858358.0
-        ],
-        [
-          1789430400,
-          302137056249.0
-        ],
-        [
-          1789516800,
-          301351700654.0
-        ],
-        [
-          1789603200,
-          301485086445.0
-        ],
-        [
-          1789689600,
-          301829260333.0
-        ],
-        [
-          1789776000,
-          302398230829.0
-        ],
-        [
-          1789862400,
-          302394939724.0
-        ],
-        [
-          1789948800,
-          302595055002.0
-        ],
-        [
-          1790035200,
-          303315097041.0
-        ],
-        [
-          1790121600,
-          303717543750.0
-        ],
-        [
-          1790208000,
-          303476957915.0
-        ],
-        [
-          1790294400,
-          303877182689.0
-        ],
-        [
-          1790380800,
-          304159717084.0
-        ],
-        [
-          1790467200,
-          304190693558.0
-        ],
-        [
-          1790553600,
-          305655856978.0
-        ],
-        [
-          1790640000,
-          305368731171.0
-        ],
-        [
-          1790726400,
-          305314753698.0
-        ],
-        [
-          1790812800,
-          304820892044.0
-        ],
-        [
-          1790899200,
-          305624967090.0
-        ],
-        [
-          1790985600,
-          306012352545.0
-        ],
-        [
-          1791072000,
-          306104536698.0
-        ],
-        [
-          1791158400,
-          306333082687.0
-        ],
-        [
-          1791244800,
-          306783323912.0
-        ],
-        [
-          1791331200,
-          306914493186.0
-        ],
-        [
-          1791417600,
-          306379092601.0
-        ],
-        [
-          1791504000,
-          305679187473.0
-        ],
-        [
-          1791590400,
-          305037595230.0
-        ],
-        [
-          1791676800,
-          305135265488.0
-        ],
-        [
-          1791763200,
-          305196344976.0
-        ],
-        [
-          1791849600,
-          305162679955.0
-        ],
-        [
-          1791936000,
-          305246247002.0
-        ],
-        [
-          1792022400,
-          304678420469.0
-        ],
-        [
-          1792108800,
-          304349421366.0
-        ],
-        [
-          1792195200,
-          304037853229.0
-        ],
-        [
-          1792281600,
-          303824917553.0
-        ],
-        [
-          1792368000,
-          303777229137.0
-        ],
-        [
-          1792454400,
-          302893761870.0
-        ],
-        [
-          1792540800,
-          302690598572.0
-        ],
-        [
-          1792627200,
-          302862615918.0
-        ],
-        [
-          1792713600,
-          302421801951.0
-        ],
-        [
-          1792800000,
-          301988147949.0
-        ],
-        [
-          1792886400,
-          301791764669.0
-        ],
-        [
-          1792972800,
-          301468679409.0
-        ],
-        [
-          1793059200,
-          300738707483.0
-        ],
-        [
-          1793145600,
-          300773406806.0
-        ],
-        [
-          1793232000,
-          299281665932.0
-        ],
-        [
-          1793318400,
+          "Oct 29",
           298928076992.0
         ],
         [
-          1793404800,
+          "Oct 30",
           298263479309.0
         ],
         [
-          1793491200,
+          "Oct 31",
           297677925337.0
         ],
         [
-          1793577600,
+          "Nov 01",
           296936473950.0
         ],
         [
-          1793664000,
+          "Nov 02",
           296026795855.0
         ],
         [
-          1793750400,
+          "Nov 03",
           295178045784.0
         ],
         [
-          1793836800,
+          "Nov 04",
           294697680371.0
         ],
         [
-          1793923200,
+          "Nov 05",
           293688954001.0
         ],
         [
-          1794009600,
+          "Nov 06",
           292771142026.0
         ],
         [
-          1794096000,
+          "Nov 07",
           292824517551.0
         ],
         [
-          1794182400,
+          "Nov 08",
           292555901669.0
         ],
         [
-          1794268800,
+          "Nov 09",
           291692842645.0
         ],
         [
-          1794355200,
+          "Nov 10",
           290771125083.0
         ],
         [
-          1794441600,
+          "Nov 11",
           290381592113.0
         ],
         [
-          1794528000,
+          "Nov 12",
           289496200713.0
         ],
         [
-          1794614400,
+          "Nov 13",
           288759774294.0
         ],
         [
-          1794700800,
+          "Nov 14",
           288805541519.0
         ],
         [
-          1794787200,
+          "Nov 15",
           288800841205.0
         ],
         [
-          1794873600,
+          "Nov 16",
           288140074114.0
         ],
         [
-          1794960000,
+          "Nov 17",
           287961571003.0
         ],
         [
-          1795046400,
+          "Nov 18",
           286926489080.0
         ],
         [
-          1795132800,
+          "Nov 19",
           285111647553.0
         ],
         [
-          1795219200,
+          "Nov 20",
           284190971642.0
         ],
         [
-          1795305600,
+          "Nov 21",
           284175478786.0
         ],
         [
-          1795392000,
+          "Nov 22",
           284420479571.0
         ],
         [
-          1795478400,
+          "Nov 23",
           284929101174.0
         ],
         [
-          1795564800,
+          "Nov 24",
           284153981738.0
         ],
         [
-          1795651200,
+          "Nov 25",
           283902915038.0
         ],
         [
-          1795737600,
+          "Nov 26",
           283624235041.0
         ],
         [
-          1795824000,
+          "Nov 27",
           283083491951.0
         ],
         [
-          1795910400,
+          "Nov 28",
           282521203722.0
         ]
       ]
@@ -11347,118 +12467,36 @@
       "asset": "SUI",
       "rule": "tvl7d",
       "severity": "Medium",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "TVL +20.2% over 7 days ($+67,584,328).",
-      "why": "Large change in DeFi capital; USD TVL also responds to asset prices and adapter changes.",
-      "source": "https://api.llama.fi/v2/historicalChainTvl/Sui",
-      "new": false,
-      "firstSeen": "2026-11-16T03:46:21.744600-06:00",
-      "scope": "watchlist"
+      "time": "2026-11-30T05:01:53.640724-06:00",
+      "change": "tvl +20.19% over 7d ($+67,584,328).",
+      "why": "USD-valued capital or settlement liquidity changed; valuation, bridges and adapter scope may contribute. Not a trade signal.",
+      "source": "https://api.llama.fi/v2/historicalChainTvl/Sui"
     },
     {
       "id": "BTC:tvl7d",
       "asset": "BTC",
       "rule": "tvl7d",
       "severity": "Medium",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "TVL -33.1% over 7 days ($-999,007,599).",
-      "why": "Large change in DeFi capital; USD TVL also responds to asset prices and adapter changes.",
-      "source": "https://api.llama.fi/v2/historicalChainTvl/Bitcoin",
-      "new": false,
-      "firstSeen": "2026-11-16T03:46:21.744600-06:00",
-      "scope": "watchlist"
+      "time": "2026-11-30T05:01:53.640724-06:00",
+      "change": "tvl -33.12% over 7d ($-999,007,599).",
+      "why": "USD-valued capital or settlement liquidity changed; valuation, bridges and adapter scope may contribute. Not a trade signal.",
+      "source": "https://api.llama.fi/v2/historicalChainTvl/Bitcoin"
     },
     {
-      "id": "BTC backdrop:fear-greed-low",
+      "id": "BTC backdrop:fear-greed",
       "asset": "BTC backdrop",
-      "rule": "fear-greed-low",
+      "rule": "fear-greed",
       "severity": "Info",
-      "time": "2026-11-30T03:53:32.633293-06:00",
+      "time": "2026-11-30T05:01:53.640724-06:00",
       "change": "Fear & Greed 19/100: Extreme Fear.",
-      "why": "An extreme mood reading, not a directional or timing signal.",
-      "source": "https://api.alternative.me/fng/?limit=91",
-      "new": false,
-      "firstSeen": "2026-11-13T04:07:38.738081-06:00",
-      "scope": "watchlist"
-    },
-    {
-      "id": "XRP:unlock-2026-11-30",
-      "asset": "XRP",
-      "rule": "unlock-2026-11-30",
-      "severity": "Medium",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "Scheduled unlock in 0.6 days: 1.57% of circulating supply.",
-      "why": "Release changes available supply; it does not establish selling. On-ledger FinishAfter via independent tracker; gross, not net circulating addition Release needs EscrowFinish; re-escrow is unknown in advance. 70% re-escrowed over the last 12 releases is historical, not a forecast.",
-      "source": "https://xrp-insights.com/xrp-radar/escrow",
-      "new": false,
-      "firstSeen": "2026-11-25T03:57:44.036405-06:00",
-      "scope": "watchlist"
-    },
-    {
-      "id": "DOT:data-revenue",
-      "asset": "DOT",
-      "rule": "data-revenue",
-      "severity": "Info",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "revenue adapter missing or older than 48 hours.",
-      "why": "Coverage failure, not ecosystem deterioration; dependent numerical alerts are suppressed.",
-      "source": "https://api.llama.fi/summary/fees/polkadot?dataType=dailyRevenue",
-      "new": false,
-      "firstSeen": "2026-11-29T03:59:47.775611-06:00",
-      "scope": "watchlist"
-    },
-    {
-      "id": "BNKR:data-fees",
-      "asset": "BNKR",
-      "rule": "data-fees",
-      "severity": "Info",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "fees adapter missing or older than 48 hours.",
-      "why": "Coverage failure, not ecosystem deterioration; dependent numerical alerts are suppressed.",
-      "source": "https://api.llama.fi/summary/fees/bankr?dataType=dailyFees",
-      "new": true,
-      "firstSeen": "2026-11-30T03:53:32.633293-06:00",
-      "scope": "watchlist"
-    },
-    {
-      "id": "BNKR:data-revenue",
-      "asset": "BNKR",
-      "rule": "data-revenue",
-      "severity": "Info",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "revenue adapter missing or older than 48 hours.",
-      "why": "Coverage failure, not ecosystem deterioration; dependent numerical alerts are suppressed.",
-      "source": "https://api.llama.fi/summary/fees/bankr?dataType=dailyRevenue",
-      "new": true,
-      "firstSeen": "2026-11-30T03:53:32.633293-06:00",
-      "scope": "watchlist"
-    },
-    {
-      "id": "SUI:data-fees",
-      "asset": "SUI",
-      "rule": "data-fees",
-      "severity": "Info",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "fees adapter missing or older than 48 hours.",
-      "why": "Coverage failure, not ecosystem deterioration; dependent numerical alerts are suppressed.",
-      "source": "https://api.llama.fi/summary/fees/sui?dataType=dailyFees",
-      "new": true,
-      "firstSeen": "2026-11-16T03:46:21.744600-06:00",
-      "scope": "watchlist"
-    },
-    {
-      "id": "SUI:data-revenue",
-      "asset": "SUI",
-      "rule": "data-revenue",
-      "severity": "Info",
-      "time": "2026-11-30T03:53:32.633293-06:00",
-      "change": "revenue adapter missing or older than 48 hours.",
-      "why": "Coverage failure, not ecosystem deterioration; dependent numerical alerts are suppressed.",
-      "source": "https://api.llama.fi/summary/fees/sui?dataType=dailyRevenue",
-      "new": true,
-      "firstSeen": "2026-11-16T03:46:21.744600-06:00",
-      "scope": "watchlist"
+      "why": "Extreme crowd mood, not a directional or timing signal.",
+      "source": "https://api.alternative.me/fng/?limit=91"
     }
   ],
-  "sourceFailures": []
+  "sourceFailures": [
+    "BTC:stables: Source unavailable",
+    "FLR:revenue: Source unavailable",
+    "ICP:fees: Source unavailable",
+    "ICP:revenue: Source unavailable"
+  ]
 }
