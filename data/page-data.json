@@ -973,10 +973,10 @@
         },
         "storyCount": 1,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "Hedera's post-quantum story is clear but dated to the Falcon standard's finalization, with no new release. Watch the Dec 8 policy panel and any signature-upgrade timeline.",
+      "researchSummary": "Hedera's PQ plan is clear but tied to Falcon's finalization; no Dec 6 release. Watch the Dec 8 policy panel.",
       "tradingActivity": 10.490127924987917,
       "tvl": {
         "current": 16725804.0,
@@ -1567,7 +1567,7 @@
         },
         "peerLabel": "Payments"
       },
-      "overview": "Hedera completed its v0.79.2 mainnet upgrade on Nov 18, with service back within seven minutes, making a single signed block stream the network's official output in place of separate record, event and signature files; app-facing APIs and SDKs were unchanged. On Nov 11 Apex Group, a fund administrator servicing more than $3.5 trillion in assets, joined the Hedera Council and said it will explore the network for tokenization, compliance and settlement, building on its Tokeny unit's earlier Hedera integration. Council members vote on upgrades, pricing and treasury decisions and run mainnet nodes. HBAR is also among the assets named in coverage of the SEC's Nov 10 approval of Nasdaq ISE options on digital-commodity ETPs. The main risk is that council seats and exploration announcements keep outpacing measurable tokenized-asset activity on the network. Hedera completed its mainnet upgrade to v0.79.4 on Nov 24 (status page), and the Block Stream testnet cutover target is Nov 25. The Nov 25 Block Stream testnet cutover target was not confirmed on Hedera's status page as of this edition. On Nov 30 Hedera highlighted Dropp Embedded, which brings Pay by Bank and Pay by Stablecoin to apps with transactions recorded on Hedera, and said its Chief Policy Officer will moderate a market-structure panel with House Financial Services Chair French Hill at the Blockchain Association Policy Summit on Dec 8. On Dec 3 Hedera said quantum-resistant hashing and encryption are in place and post-quantum signatures and user keys are targeted for 2027. On Dec 5 Hedera said hashing and encryption are already quantum-resistant and that it will adopt Falcon signatures once the standard is final, via key rotation."
+      "overview": "Hedera's post-quantum position is partly in place: it says its hashing (SHA-384) and encryption (AES-256) are already quantum-resistant, and it plans Falcon signatures via key rotation once that standard is finalized, targeting PQ signatures and keys in 2027. No new release was announced on Dec 6. Hedera's chief policy officer moderates a market-structure panel with Rep. French Hill in Washington on Dec 8. DefiLlama shows Hedera TVL roughly flat over 7 days. The main risk is that signature migration depends on the timing of an external standard."
     },
     {
       "symbol": "XRP",
@@ -1737,7 +1737,7 @@
         },
         "storyCount": 2,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Ripple pulled XRPL's quantum timeline forward, but any scheme still needs an amendment vote after the lending upgrade stalled on Dec 1. Watch the year-end plan.",
@@ -2469,7 +2469,7 @@
         },
         "storyCount": 1,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Stellar now has the most specific post-quantum timeline among focus networks for ordinary accounts, plus a regulated sovereign-bond milestone. Watch for the Stage 2 CAP and validator vote.",
@@ -3176,7 +3176,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Quant Fusion's public mainnet opening on Nov 23 gives the newer stack its first broadly accessible production surface. Access is KYC-gated and no transaction or value data has been published, so adoption cannot yet be measured. The Clearing House availability in 1H 2027 remains the larger institutional milestone.",
@@ -3365,7 +3365,7 @@
         },
         "storyCount": 1,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "An app-layer exploit at ICPSwap (losses to be covered) weighs on ICP DeFi while UNDP pilots continue. Watch ICPSwap's withdrawal reopening and audit.",
@@ -3867,7 +3867,7 @@
         },
         "storyCount": 1,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Hydration has reopened, but covering apyUSD bad debt needs a governance vote. Watch the proposal and the Dec 9 PQ AMA.",
@@ -4324,7 +4324,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "The Launch SDK is Bankr's most significant opening of its stack, extending distribution to other apps and agents. It is official and live, but its fee effect will only show over the coming weeks. Watch fee and revenue trends.",
@@ -4807,10 +4807,10 @@
         },
         "storyCount": 1,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "No new release on Dec 5: user PQ wallets have been live since November and chain-level migration is the stated next step, undated. Watch subnet output and the node/governance key plan.",
+      "researchSummary": "No new Dec 6 release; user PQ wallets are live and chain-level migration is undated. Watch for a dated node/governance key plan.",
       "tradingActivity": 12.814681783581172,
       "tvl": {
         "current": null,
@@ -4856,7 +4856,7 @@
         },
         "peerLabel": "AI & compute"
       },
-      "overview": "Bittensor's recent news is about apps, payments and security rather than governance. The Nov 23 increase to a 160-subnet cap drew a backlash that cooled without a rule change; subnet teams then shipped consumer agent apps such as Bitts and DeBot, and on Nov 30 the Opentensor Foundation promoted Gamma credits for paying subnets from one TAO wallet. On Dec 1 it shipped a quantum-resistant wallet upgrade supporting ML-DSA-65 and Falcon-512/1024 with optional automatic key rotation that keeps accounts, balances and stake intact, and said Chutes is serving DeepSeek V3.2 on NEAR AI Cloud inside hardware-protected environments. Decisions still run through sudo, and paid subnet demand remains largely undisclosed. The main risk is emissions growing faster than measurable revenue. On Dec 2 Opentensor said Amazon's new open model Ergo was already served on Bittensor's engy at 35% below Amazon's price. Dec 3 brought no new protocol release: Opentensor repeated that quantum-resistant ML-DSA-65 and Falcon wallets shipped Dec 1 are live, co-founder const said governance would halt vulnerable transactions if a signature break occurred, and REAX 1.4, built through Bittensor competition, topped the Decision Index on Hugging Face. On Dec 5 Opentensor reiterated that ML-DSA-65, Falcon-512 and Falcon-1024 signatures are live and said the chain's node and governance keys will be migrated next, with no date."
+      "overview": "Bittensor offers post-quantum wallets today: ML-DSA-65, Falcon-512 and Falcon-1024 signatures have been live on mainnet since November with optional key rotation. Opentensor said on Dec 5 that the chain itself, including node and governance keys, migrates next, with no date. CoinGecko added TAO to its quantum-resistant category (reported Dec 6), and co-founder Const's Dec 6 posts were commentary rather than releases. No new release, outage or incident was reported on Dec 6. The main risk is that node and governance keys remain classical for now, and subnet demand is not measured on this dashboard."
     },
     {
       "symbol": "ONDO",
@@ -5020,7 +5020,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Ondo Prime (Dec 2) opens direct issuance and redemption of tokenized stocks and ETFs to eligible individuals, on top of steady shelf expansion. Eligibility limits apply and adoption figures are not public.",
@@ -5490,7 +5490,7 @@
         },
         "storyCount": 1,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Algorand pairs live post-quantum accounts with new Solidity tooling in early access; its stablecoin-value alert remains active. Watch compiler adoption and the xGov pause.",
@@ -6250,10 +6250,10 @@
         },
         "storyCount": 2,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "Sui is promising fast post-quantum features (multisig 'within days', ML-DSA 'coming soon') while its TVL and stablecoin alerts stay active. Watch for the actual mainnet release.",
+      "researchSummary": "Promised PQ multisig had not shipped by Dec 6 and TVL/stablecoin alerts remain active. Watch for the mainnet release.",
       "tradingActivity": 20.48607814649939,
       "tvl": {
         "current": 302259837.0,
@@ -6844,7 +6844,7 @@
         },
         "peerLabel": "Smart-contract platforms"
       },
-      "overview": "Sui's biggest launch of the year went live on Nov 19: Hashi, its native Bitcoin-finance layer, keeps deposited BTC on Bitcoin and mints an equal amount of hBTC on Sui under validator security, with Fluid's lending protocol accepting hBTC for USDC loans and HoneyB vaults on Upshift from day one. More than 20 partners are involved, including Anchorage Digital (through its Porto wallet), Cumberland and Wave Digital Assets as liquidity providers, and Cetus, Suilend and Bluefin for retail access; BitGo access and tri-party settlement follow in early 2027. Earlier in the month Sui showed a Verifiable Agent Arbiter with Google Cloud and promoted Allowances (Nov 17), spending caps for agent keys, while the Slush wallet added multichain USDC deposits (Nov 18). Sui said on Nov 22 that USDC on Sui goes live in Samsung Wallet on Nov 23 for up to 82 million eligible US Galaxy devices, with gasless transfers and USDC as the only asset. Sui value locked is down 14.3% over 7 days as of this morning, inside the alert rule and during a market-wide decline. The main risk is that Hashi's announced commitments do not turn into deposited BTC, and that wallet and app attrition continues. DeepBook App moved to beta on Nov 24 with more markets and a leaderboard. On Nov 26 Bluefin said it will discontinue Bluefin Perps, which it says carried 95% of Sui's all-time perps volume, at 3 PM CST on Dec 4, citing the Sui team internalizing perps initiatives; Bluefin Spot continues. On Nov 27 Sui said more than 1,000 BTC had been deposited and minted as hBTC in Hashi's first week, with over 90% supplied to lending markets (team figures). Mysten Labs released mainnet v1.85.2 on Dec 2 with protocol version 144, enabling staggered transaction submission under heavy duplicate load. On Dec 3 Sui accelerated its post-quantum roadmap, with address aliases for key rotation and ML-DSA signing including multisig coming soon; ML-DSA-65 is on testnet and mainnet follows in the coming months. On Dec 5 Mysten Labs co-founder Adeniyi Abiodun said quantum-safe multisig will reach Sui mainnet 'within days'; nothing has shipped yet."
+      "overview": "Sui is accelerating post-quantum features while its onchain value shrinks. After its Dec 3 roadmap acceleration (address aliases for key rotation, ML-DSA signing 'coming soon'), Mysten Labs co-founder Adeniyi Abiodun said on Dec 5 that quantum-safe multisig would reach mainnet 'within days'; nothing had shipped as of Dec 6. DefiLlama shows Sui TVL down about 28% and stablecoins down about 19% over 7 days, while 7-day fees are up about 318%, all active Medium alerts. Next to watch is the actual mainnet release of PQ multisig and ML-DSA accounts. The main risk is a gap between promised and shipped security features while liquidity leaves."
     },
     {
       "symbol": "RENDER",
@@ -6980,7 +6980,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
       "researchSummary": "Forth is live in beta, giving RENDER a spending use in AI inference, and the final RNP-025 vote opens today. Both strengthen token economics on paper. Paid volume after discounts is the proof.",
@@ -7171,10 +7171,10 @@
         },
         "storyCount": 2,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "Axelar is concentrating verifier resources on chains with volume, adding HyperEVM while proposing 23 removals. Watch the Dec 6 vote.",
+      "researchSummary": "Proposal 514 passed, so Axelar drops 23 low-volume chains and concentrates security on the rest; no focus network is affected. Watch the Jan 14, 2027 bridge-out deadline.",
       "tradingActivity": 10.73083355513959,
       "tvl": {
         "current": null,
@@ -7220,7 +7220,7 @@
         },
         "peerLabel": "Tokenization & interop"
       },
-      "overview": "Axelar Proposal 511 has passed, approving ITS trust-configuration calls involving robinhood across 20 destination chains. The named set includes Hedera and XRPL EVM alongside established EVM networks. Approval is a completed governance milestone, but destination execution and actual transfers still require independent verification. Separately, Keplr\u2019s recovery-wallet list includes Axelar in the Web3Auth incident response, which is wallet infrastructure exposure rather than evidence of an Axelar consensus or bridge exploit. On Nov 17 Axelar signed an MOU with Korean tokenization firm Apanda Partners to tokenize Korean loan receivables and infrastructure assets for qualified overseas investors, with issuance across chains including XRPL, subject to Korean approvals. The next checks are successful configuration execution and production messages, while cross-chain security and shared-provider dependencies remain the main risks. On Nov 25 Axelar made Ethereum-native USDT available for cross-chain transfers through its network; no volume data was published. On Nov 30 the Cosmos Hub halted to patch an unexploited vulnerability; Axelar did not report any effect on its own network, but the Hub resumed on Dec 1 with over 90% of voting power and IBC routes are settling again. On Dec 2 Axelar opened transfers from 40+ chains to Hyperliquid's HyperEVM. On Dec 3 Axelar proposed discontinuing 23 low-activity chain integrations (none on the focus list); voting closes Dec 6 and affected assets would need to be bridged out by Jan 14, 2027. On Dec 4 Axelar brought Paxos's PAX Gold to the XRP Ledger."
+      "overview": "Axelar is narrowing its network to the chains that carry volume. Governance proposal 514 passed on Dec 6, discontinuing 23 low-activity chain integrations including Celestia, Sei, Scroll, Fantom and Terra; no focus-list network is affected, and users on those chains have until Jan 14, 2027 to bridge out. On Dec 4 Paxos's PAX Gold went live on the XRP Ledger through Axelar, adding a tokenized-commodity route. Axelar's 2026 roadmap centers on institutional adoption and economic security. The main risks are reduced reach and a hard deadline for users on the dropped chains; Axelar message volumes are not tracked on this dashboard."
     },
     {
       "symbol": "NEAR",
@@ -7349,10 +7349,10 @@
         },
         "storyCount": 2,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "A Fidelity fund filing, record Intents usage and now one-click PQ key rotation keep NEAR among the week's stronger focus networks. Watch the SEC process and PQ key uptake.",
+      "researchSummary": "Record Intents and near.com volumes add usage evidence to a week that also brought a Fidelity fund filing and PQ key rotation. Watch whether volume holds as volatility fades.",
       "tradingActivity": 23.979108694430483,
       "tvl": {
         "current": 133780351.0,
@@ -7943,7 +7943,7 @@
         },
         "peerLabel": "Smart-contract platforms"
       },
-      "overview": "NEAR's week was about distribution and usage. On Dec 4 Fidelity filed a preliminary S-1 for the Fidelity NEAR Fund (proposed Nasdaq ticker FNEA), which may stake its NEAR, and NEAR said NEAR Intents had a record day with more than $440 million in volume and $1.2 million in fees across 35-plus chains, after passing $40 billion in all-time volume in November. near.com added Tether Gold (XAUT) for confidential deposits, swaps and payments, following nZhipu tokenized-share exposure and OpenBot agent payments on Dec 2. ML-DSA post-quantum keys have been live on mainnet since July, which co-founder Illia Polosukhin discussed on Bankless. Main risks: the fund is only a preliminary filing, and record days in volatile markets may not last. On Dec 5 NEAR added one-click rotation to ML-DSA post-quantum keys for accounts, keeping assets in place."
+      "overview": "NEAR had one of the strongest weeks on the focus list. Fidelity filed an S-1 on Dec 4 for a staking-enabled NEAR fund (FNEA) on Nasdaq; it is not yet effective. On Dec 5 NEAR added one-click rotation to ML-DSA post-quantum keys, and on Dec 6 NEAR Intents set a single-day record above $500M ($1.2B+ over three days) while near.com logged a record $136M confidential-trading day. Next to watch are the SEC process for FNEA and whether Intents volume holds once crash-driven trading cools. The main risk is that record volume reflects volatile market conditions rather than retained users."
     },
     {
       "symbol": "SOL",
@@ -8185,10 +8185,10 @@
         },
         "storyCount": 2,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "No new Dec 5 development; Solana's March 31, 2027 PQ asset-security target and Harmonia onboarding remain the story. Watch Agave v4.5 adoption (Dec 7) and the public PQ cluster.",
+      "researchSummary": "No new Dec 6 development; the weekly recap restated the Mar 31, 2027 PQ asset-security target. Watch Agave v4.5 adoption (Dec 7) and activations from Dec 14.",
       "tradingActivity": 18.23824593511129,
       "tvl": {
         "current": 3956209052.0,
@@ -8779,7 +8779,7 @@
         },
         "peerLabel": "Smart-contract platforms"
       },
-      "overview": "Solana's December story is a dated quantum-safety plan layered on steady runtime delivery. Solana committed early on Dec 3 to post-quantum asset security on mainnet by March 31, 2027, and Anza's Dec 3 write-up added multi-scheme key registration, a further transaction-size increase with that release, a public post-quantum cluster next and Phase 2 consensus protection by the end of 2027. Runtime work continued with SIMD-0449 and SIMD-0512 activations on Dec 1-2 and the staged Agave v4.5 rollout. Tokenization keeps landing: Superstate's Apollo-linked APRIME fund and Canton Coin arrived on Dec 3, Solana reports 1.28 million RWA-holding wallets, and the Solana Foundation joined Hong Kong's Tokenized Securities Framework. The main open questions are the final schemes, signature-size costs and how bridges and wallets migrate. On Dec 4 SIMD-0599 went live at epoch 1105, Quantus's QTC launched via Sunrise, and Allfunds' Project Harmonia admitted 29 tokenized funds from 22 managers for Solana distribution. On Dec 5 Solana's official account shared a post-quantum explainer recapping its Dec 3 plan; no new release or incident was reported."
+      "overview": "Solana's December story is a dated post-quantum plan layered on steady runtime delivery. Solana committed on Dec 3 to post-quantum asset security on mainnet by March 31, 2027, led by Anza and Jump's Firedancer team, with consensus-level protection targeted by the end of 2027; a proposed consensus design, Quantumglow, was first presented in October. Runtime work continued with SIMD-0599 going live at epoch 1105 on Dec 4 and the staged Agave v4.5 rollout (general adoption planned Dec 7, feature activations from Dec 14). Tokenization keeps landing, including Allfunds' Project Harmonia cohort of 29 funds from 22 managers (reported; funds not yet live). Dec 6 brought no new release, outage or incident. The main open questions are the final signature schemes, signature-size costs and how bridges and wallets migrate."
     },
     {
       "symbol": "FLR",
@@ -8967,10 +8967,10 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "Dec 1 shipped the smoother XRP-to-Firelight path in Xaman and opened the FIP.17 vote. Both target XRPFi adoption. Watch FXRP deposits, the Dec 7 vote result and ATLAS going live today.",
+      "researchSummary": "Two Dec 7 deadlines (FIP.17 vote, Firelight claims) and the Zero validator role are the near-term items, while the TVL alert stays active. Watch the FIP.17 result.",
       "tradingActivity": 1.1436112557658402,
       "tvl": {
         "current": 95810575.0,
@@ -9436,7 +9436,7 @@
         },
         "peerLabel": "Tokenization & interop"
       },
-      "overview": "Flare is widening its role as a security provider while lowering friction for XRP holders. It became a genesis validator on LayerZero's Zero on Nov 27, and the ATLAS trading-engine launch there was moved to Dec 2 at 5 PM CST. On Dec 1 FIP.17 voting opened on bringing Flare Confidential Compute to mainnet (through Dec 7; wrapped or staked FLR), and Flare upgraded its Smart Accounts app in Xaman so XRP holders can enter vaults including Firelight with one XRPL signature and no new wallet or gas token. Firelight also went live on the Portals yield dashboard. The main risk is that integrations arrive faster than measurable FXRP deposits, usage or fees. On Dec 2 LayerZero's ATLAS went live on Zero, Flare said its XRP-to-options yield path with Derive and Yuzu is complete, and Firelight began providing cover for Sentora's Protected RWA Vault."
+      "overview": "Flare is building out XRP DeFi and confidential compute. FIP.17, which would bring Flare Confidential Compute to mainnet, closes voting on Dec 7, the same day the Firelight FXRP Early Contributor claim window closes (10 AM ET / 9 AM CST), with unclaimed FXRP returned to the protocol. Flare's Dec 6 weekly recap said it is a genesis validator helping secure LayerZero's new Zero blockchain and highlighted an upgraded Flare Smart Accounts flow in Xaman. Firelight's stXRP earns cover fees and can be used on SparkDEX and Spectra. The main risk is shrinking onchain value: DefiLlama shows Flare TVL down about 28% over 7 days (active Medium alert)."
     },
     {
       "symbol": "HYPE",
@@ -9605,10 +9605,10 @@
         },
         "storyCount": 3,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "No new Dec 5 development; DefiLlama shows 7-day fees and revenue up about 85% as crash-driven trading surged. Fidelity's FHYP filing and the Q1 2027 PQ proposal remain the key open items.",
+      "researchSummary": "No new official Dec 6 development; crash-driven trading lifted 7-day fees and revenue about 84%. Fidelity's FHYP filing and the Q1 2027 PQ proposal remain the key open items.",
       "tradingActivity": 11.885828105647219,
       "tvl": {
         "current": 2101824811.0,
@@ -10199,7 +10199,7 @@
         },
         "peerLabel": "DeFi & trading"
       },
-      "overview": "Hyperliquid's week paired a security reset with institutional and policy progress. On Dec 4 Fidelity filed a preliminary S-1 for the Fidelity Hyperliquid Fund (proposed Nasdaq ticker FHYP), which would hold HYPE and may stake it, three days after confirming the fund's Delaware trust. The same day the Hyperliquid Policy Center filed a second amicus brief backing the CFTC in CME's lawsuit over US-listed perpetual futures, the product at the core of Hyperliquid. Early on Dec 4 Hyperliquid made post-quantum migration a top priority, with a technical proposal due in Q1 2027, because its L1 relies on secp256k1 signatures. The main risks are the unconfirmed secp256k1 attack claim and the time a signature migration takes; the fund also needs the SEC process to complete."
+      "overview": "Hyperliquid remains the dominant onchain perpetuals venue through the crash. DefiLlama shows 7-day fees of about $42.9M and revenue of about $32.8M, both up roughly 84% on the prior week as volatility drove trading (a Medium metric alert, not an incident). Fidelity filed an S-1 on Dec 4 for a staking-enabled Hyperliquid fund (FHYP), and the Hyperliquid Policy Center filed a second amicus brief backing the CFTC in CME v. Selig. On Dec 4 Hyperliquid made post-quantum migration a 'top priority', noting it relies on secp256k1 for user and validator signatures, with a technical proposal expected in Q1 2027; no new official announcement followed on Dec 6. The main risks are its dependence on secp256k1, the unresolved US perpetuals case and fee levels that may fall as markets calm."
     },
     {
       "symbol": "AERO",
@@ -10337,7 +10337,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": [
           "https://injective.com/blog/inj-on-base",
           "https://aero.xyz/aero-upgrade/",
@@ -10838,10 +10838,10 @@
         },
         "storyCount": 4,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": []
       },
-      "researchSummary": "Ethereum's PQ work is moving to testing (pq-devnet-2 targets Dec 8) as the labs confirm weaknesses without naming schemes, and its main lending market cleared record liquidations cleanly. Watch devnet results and any disclosure of affected curves.",
+      "researchSummary": "The BN254 warning moves Ethereum's AI-cryptography exposure from theory to action for privacy apps, while L1 and ordinary wallets are unaffected. Watch Tornado Cash outflows, rollup responses and pq-devnet-2 on Dec 8.",
       "tradingActivity": 18.14486176913603,
       "tvl": {
         "current": 31637855007.0,
@@ -11432,7 +11432,7 @@
         },
         "peerLabel": "Smart-contract platforms"
       },
-      "overview": "Ethereum is reorganizing around what the community now calls PQAI, security against both quantum computers and AI-found attacks. On Dec 2 the Ethereum Foundation set a goal of post-quantum security before the end of 2027, and on Dec 3 researcher Justin Drake warned that secp256k1 can no longer be considered unconditionally safe after an unpublished AI-found classical attack, with the EF telling custodians, bridges and security councils to review key management. FOCIL's co-author withdrew it from the Hegota fork to free capacity for the transition, and Vitalik Buterin outlined an account-level path built on EIP-8141 plus a standardized leanSPHINCS wallet. Glamsterdam testing continues toward the Dec 15 Hoodi fork. The open risks are an unconfirmed attack timeline, BLS and KZG exposure on the consensus layer and how fast wallets ship. On Dec 4 client teams targeted Dec 8 for pq-devnet-2, a 65,536-validator post-quantum test network using leanXMSS signatures, and the EF's Kohaku private transactions went live in the Ambire wallet. On Dec 5 OpenAI and Anthropic confirmed AI-found weaknesses in some deployed cryptography (scope undisclosed, NIST PQ unaffected), and LlamaRisk reported Aave cleared a record $399M of liquidations in the Dec 4\u20135 crash with under $1 of bad debt."
+      "overview": "Ethereum is at the center of the AI-cryptography scare. On Dec 6 the Ethereum Foundation declared the BN254 pairing curve insecure against classical attackers and told Tornado Cash users to withdraw over the coming weeks, while stressing that Ethereum L1 and ordinary wallets are not at risk. Vitalik Buterin said BLS12-381, used in consensus, is no longer 'comfortably safe' and that even-more-accelerated plans for a bare-bones transition to post-quantum consensus are being refined, alongside pushing leanPCS for quantum-safe privacy. Testing is under way: pq-devnet-2 with 65,536 validators targets Dec 8 and Glamsterdam reaches the Hoodi testnet on Dec 15. Core DeFi held up in the Dec 4\u20135 crash, with Aave clearing a record $399M of liquidations and under $1 of bad debt. The main risk is that rollups, bridges and privacy apps relying on BN254 or BLS migrate more slowly than attack capability improves."
     },
     {
       "symbol": "VET",
@@ -11568,7 +11568,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": [
           "https://x.com/vechainofficial/status/2127037370872528943",
           "https://x.com/vechainofficial/status/2125597475398709621",
@@ -12058,7 +12058,7 @@
         },
         "storyCount": 0,
         "windowDays": 7,
-        "asOf": "2026-12-06T04:11:49-06:00",
+        "asOf": "2026-12-07T04:09:54-06:00",
         "sources": [
           "https://xdc.org",
           "https://www.keyban.io/en/blog/posts/xdc-network-partners-with-keyban-non-custodial-onchain-accounts-for-ai-agents/",
@@ -13400,19 +13400,34 @@
   ],
   "marketAlerts": [
     {
-      "id": "market:secp256k1-ai-attack-warning-2026-12-03",
+      "id": "market:bn254-insecure-ef-2026-12-06",
       "asset": "Market-wide",
       "scope": "market",
       "rule": "market-event",
       "severity": "High",
-      "time": "2026-12-03T17:43:06Z",
-      "change": "AI-found cryptography weaknesses: Ethereum researcher's secp256k1 warning (Dec 3) now followed by an OpenAI\u2013Anthropic statement confirming weaknesses in some deployed cryptography (schemes undisclosed)",
-      "summary": "At about 11:43 AM CST on Dec 3, Ethereum Foundation researcher Justin Drake declared 'cryptographic war mode', saying frontier AI has found an improved classical attack on elliptic-curve discrete log so that secp256k1, used by Bitcoin, Ethereum and Hyperliquid signatures, can no longer be considered unconditionally safe, with BLS12-381 and BN254 more exposed. He said the runtime is not public, called his estimate of a drop toward about 85-bit security speculative, told holders under $10 million no action is needed and urged custodians to rotate exposed public keys and migrate within about 8-12 weeks. The Ethereum Foundation said custodians, bridge operators and security councils should review key management now; Coinbase declared a Code Red on post-quantum protections, and Binance said there is no public evidence major chains' cryptography is broken. No AI lab or government agency has confirmed the attack. Update, Dec 5: OpenAI and Anthropic said their models separately found weaknesses in the mathematics of some cryptography that protects the internet, reported them to the US government (referenced in the Dec 2 guidance), and said NIST's post-quantum standards are unaffected and there is no immediate public threat; they did not name the affected schemes. OpenAI researchers also denied a Dec 4 rumor from Martin Shkreli that OpenAI had proved P=BQP. Whether secp256k1 specifically is affected remains unconfirmed.",
-      "why": "It is the first time a senior core researcher has told the industry to act on a claimed near-term break of the curve securing most crypto keys, and it touches ETH, HYPE, BTC and secp256k1 accounts on XRPL directly. The facts confirmed today are the warnings and responses, not the attack itself; watch for a published result or official confirmation.",
-      "source": "https://x.com/drakefjustin/status/2128545577956782355",
+      "time": "2026-12-06T14:12:23Z",
+      "change": "Ethereum Foundation says the BN254 curve should now be treated as insecure, even against classical attackers; Tornado Cash users told to withdraw over the coming weeks (Ethereum L1 not at risk)",
+      "summary": "At 8:12 AM CST on Dec 6 the Ethereum Foundation published a security warning by Justin Drake and Antonio Sanso saying BN254, the pairing curve behind Tornado Cash and many SNARK-based systems on Ethereum and other chains, should be treated as insecure against classical (non-quantum) attackers. Tornado Cash users are advised to calmly withdraw in the coming weeks to fresh addresses and to beware of fake recovery sites; RAILGUN and Privacy Pools also depend on BN254, and rollups, bridges and apps using BN254 proofs on any chain were told to re-examine their defence in depth. Drake wrote there is now a material chance that forging a single proof to drain Tornado Cash costs far less in compute than the hundreds of millions of dollars it holds, while Vitalik Buterin said the reasoning rests on BN254's existing ~78-bit security plus unconfirmed signals that elliptic curves have been weakened. No exploit of Tornado Cash or any rollup has been reported, and ETH and tokens in ordinary wallets need no action.",
+      "why": "It is the first concrete, practical consequence of the AI-found cryptography weaknesses confirmed by OpenAI and Anthropic on Dec 5: a curve securing hundreds of millions of dollars is declared breakable by well-resourced attackers. Any focus-network bridge, rollup or privacy app that verifies BN254 proofs inherits this risk, and scams posing as 'withdrawal help' are likely.",
+      "source": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
       "verified": true,
-      "new": false,
-      "updated": true
+      "new": true,
+      "updated": false
+    },
+    {
+      "id": "market:dory-exploit-2026-12-06",
+      "asset": "Market-wide",
+      "scope": "market",
+      "rule": "market-event",
+      "severity": "Medium",
+      "time": "2026-12-06T11:53:00Z",
+      "change": "Dory, a small token project on Arbitrum, exploited for about $2.2\u20132.3M: tokens swept from ~2,250 wallets and 1M unbacked DORY minted, then sold for USDC",
+      "summary": "Blockaid reported at 5:53 AM CST on Dec 6 that an attacker swept DORY tokens from about 2,250 user wallets and minted 1,000,000 unbacked DORY through the project's rewards distributor, then sold everything for USDC across about 140 transactions, roughly $2.31 million in total. PeckShield confirmed the mint and said the exploiter swapped the stolen DORY for about 2.23 million USDC and is holding it in a single address, with DORY down about 99.9%. No statement from the Dory team had been published as of the reports. The incident does not involve any focus-list network.",
+      "why": "It is a reminder that wallet-delegation and rewards-contract permissions remain a live attack surface during a stressed market. Exposure is limited to Dory users; it is listed as a notable smaller exploit, not a systemic event.",
+      "source": "https://x.com/blockaid_/status/2129544810340180326",
+      "verified": true,
+      "new": true,
+      "updated": false
     },
     {
       "id": "market:icpswap-exploit-2026-12-02",
@@ -13430,21 +13445,6 @@
       "updated": false
     },
     {
-      "id": "market:hydration-exploit-2026-12-03",
-      "asset": "Market-wide",
-      "scope": "market",
-      "rule": "market-event",
-      "severity": "Medium",
-      "time": "2026-12-03T08:01:00Z",
-      "change": "Hydration, a Polkadot DeFi chain, hit by a ~$2.23M exploit on Dec 3; root cause patched, protocol fully operational again Dec 4 with only the apyUSD market paused",
-      "summary": "At about 2:01 AM CST on Dec 3 Hydration said it was responding to an active exploit, had triggered its security procedures, paused the relevant operations and was working with security partners. It said around 1,421 ETH (about $2.23 million) left Hydration and the remaining affected funds are frozen. The Defiant reports an onchain message offering a 160 ETH bounty with a Saturday deadline for returning the rest. The root cause has not been published. Update, late Dec 3 (CST): Hydration said a runtime upgrade fixed the root cause in Frontier, the Substrate EVM compatibility layer, funds held by its Withdrawal Limiter repaid the malicious borrows, and the EVM, deposits and outbound transfers will reopen with lower limits during monitoring; the drained ETH has not been reported returned. Update, Dec 4 (12:49 PM CST): Hydration said it is fully operational; the apyUSD market stays paused pending bad-debt settlement, the protocol can cover the shortfall subject to a governance vote (proposal to follow), and a whitehat returned part of the funds. Amounts have not been published.",
-      "why": "Hydration runs the Omnipool, one of the main DeFi venues in the Polkadot ecosystem, so the incident touches DOT-ecosystem liquidity even though the relay chain itself is unaffected. The post-mortem and any recovery are the next milestones.",
-      "source": "https://x.com/hydration_net/status/2128399160571306162",
-      "verified": true,
-      "new": false,
-      "updated": false
-    },
-    {
       "id": "market:binance-pq-cold-wallet-2026-12-05",
       "asset": "Market-wide",
       "scope": "market",
@@ -13456,11 +13456,26 @@
       "why": "Very large on-chain transfers from Binance cold wallets are expected over the next few days and should not be read as sales or as a security incident. Expect scams that use 'quantum wallet migration' as a pretext; Binance says it will never ask users to move funds.",
       "source": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
       "verified": true,
+      "new": false,
+      "updated": false
+    },
+    {
+      "id": "market:kraken-occ-trust-charter-2026-12-04",
+      "asset": "Market-wide",
+      "scope": "market",
+      "rule": "market-event",
+      "severity": "Info",
+      "time": "2026-12-04T22:39:00Z",
+      "change": "Kraken parent Payward wins conditional OCC approval to charter a national trust bank for digital-asset custody",
+      "summary": "Payward, the parent of the Kraken exchange, said on Dec 4 (about 4:39 PM CST) that the US Office of the Comptroller of the Currency granted conditional approval to charter a national trust bank, Payward National Trust Company. Coverage says the bank would focus on fiduciary custody of digital assets for institutions under federal oversight. The approval is conditional, so the bank must still meet the OCC's requirements before opening. No launch date was given.",
+      "why": "Another top exchange moving into federally supervised custody broadens regulated access points for the assets on the focus list. It is a conditional step, not an operating bank.",
+      "source": "https://x.com/krakenfx/status/2128982572868792598",
+      "verified": true,
       "new": true,
       "updated": false
     }
   ],
-  "marketAlertsReviewedAt": "2026-12-06T04:11:49-06:00",
+  "marketAlertsReviewedAt": "2026-12-07T04:09:54-06:00",
   "resolvedAlerts": [
     {
       "id": "BNKR:fees7d",
@@ -14660,6 +14675,16 @@
         "reviewedAt": "2026-12-06T04:02:32-06:00"
       },
       {
+        "id": "axl-2027-01-14-77",
+        "asset": "AXL",
+        "date": "2027-01-14",
+        "title": "Bridge-out deadline for the 23 discontinued Axelar chains",
+        "source": "https://axelarscan.io/proposal/514",
+        "status": "Official (proposal 514 passed Dec 6)",
+        "time": "Time unspecified",
+        "reviewedAt": "2026-12-07T04:02:35-06:00"
+      },
+      {
         "id": "ondo-2027-cliff",
         "asset": "ONDO",
         "date": "2027-01-17",
@@ -15050,6 +15075,131 @@
   "news": [
     {
       "assets": [
+        "ETH",
+        "Market-wide"
+      ],
+      "title": "Ethereum Foundation declares the BN254 curve insecure, even against classical attackers, and tells Tornado Cash users to withdraw over the coming weeks; Ethereum L1 is not at risk",
+      "body": "At 8:12 AM CST on Dec 6 the Ethereum Foundation published a security warning by Justin Drake and Antonio Sanso saying BN254, the pairing curve behind Tornado Cash and many SNARK-based systems on Ethereum and other networks, should now be treated as insecure against classical, non-quantum attackers. It advised Tornado Cash users to calmly withdraw in the coming weeks to fresh addresses, warned of fake recovery sites, said RAILGUN and Privacy Pools also depend on BN254, and told rollups, bridges and apps using BN254 proofs on any chain to re-examine their defence in depth. Drake wrote that there is now a material chance that forging a single proof to drain Tornado Cash costs far less in compute than the hundreds of millions of dollars it secures, and said he found no rollup relying solely on the curve. Vitalik Buterin explained that BN254 was already down to about 78 bits of security and that unconfirmed 'whisper networks' point to elliptic curves being significantly weakened, which also leaves BLS12-381 'no longer comfortably safe' and has developers refining even-more-accelerated plans for post-quantum consensus. No exploit of Tornado Cash or any rollup has been reported, and ETH and tokens in ordinary wallets need no action.",
+      "why": "This is the first concrete consequence of the AI-found weaknesses OpenAI and Anthropic confirmed on Dec 5: a curve securing hundreds of millions of dollars is declared breakable by well-resourced attackers. Bridges, rollups and privacy apps on any focus network that verify BN254 proofs now need to review their defences, and Ethereum's consensus-layer PQ timeline is likely to speed up again.",
+      "tag": "Yikes",
+      "tagReason": "Widely used ZK curve declared breakable; L1 safe, no exploit yet.",
+      "sources": [
+        {
+          "title": "Ethereum Foundation blog \u00b7 BN254 security warning",
+          "href": "https://blog.ethereum.org/2026/12/06/bn254-security-warning"
+        },
+        {
+          "title": "Ethereum Foundation on X \u00b7 Security update",
+          "href": "https://x.com/ethereumfndn/status/2129579712187949567"
+        },
+        {
+          "title": "Justin Drake on X \u00b7 Call to action",
+          "href": "https://x.com/drakefjustin/status/2129579814008893844"
+        },
+        {
+          "title": "Vitalik Buterin on X \u00b7 Why BN254 is now unsafe",
+          "href": "https://x.com/VitalikButerin/status/2129619575419617493"
+        }
+      ],
+      "date": "Dec 6, 2026",
+      "section": "Yesterday",
+      "id": "news-20261207-0",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+      "summary": "At 8:12 AM CST on Dec 6 the Ethereum Foundation published a security warning by Justin Drake and Antonio Sanso saying BN254, the pairing curve behind Tornado Cash and many SNARK-based systems on Ethereum and other networks, should now be treated as insecure against classical, non-quantum attackers."
+    },
+    {
+      "assets": [
+        "NEAR"
+      ],
+      "title": "NEAR Intents sets a single-day record above $500M ($1.2B+ over three days) as near.com logs its biggest confidential-trading day",
+      "body": "NEAR Protocol said on Dec 6 that more than $500 million moved through NEAR Intents in 24 hours, a new single-day record, and more than $1.2 billion across the last three days; the NEAR Intents account said the record followed $300M+ and $440M+ days earlier in the week. Separately, NEAR said near.com, its multichain account app with confidential trading, had its biggest day ever with $136 million traded in 24 hours. The volume came during the market's sharpest selloff in years, when cross-chain swaps of stablecoins and major assets spiked across venues. The figures are NEAR's own; no independent breakdown by asset or user count was published.",
+      "why": "Intents is NEAR's main cross-chain product, and record throughput in a stress week shows real demand for its swap routing alongside this week's Fidelity fund filing and post-quantum key rotation. Crash-driven volume may not persist, so sustained levels matter more than the peak.",
+      "tag": "Rocket",
+      "tagReason": "Record cross-chain usage, self-reported, during a volatile week.",
+      "sources": [
+        {
+          "title": "NEAR on X \u00b7 NEAR Intents record",
+          "href": "https://x.com/NEARProtocol/status/2129664087990902793"
+        },
+        {
+          "title": "NEAR Intents on X \u00b7 $500M+ day",
+          "href": "https://x.com/near_intents/status/2129662019582533676"
+        },
+        {
+          "title": "NEAR on X \u00b7 near.com record day",
+          "href": "https://x.com/NEARProtocol/status/2129614381184888976"
+        }
+      ],
+      "date": "Dec 6, 2026",
+      "section": "Yesterday",
+      "id": "news-20261207-1",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://x.com/NEARProtocol/status/2129664087990902793",
+      "summary": "NEAR Protocol said on Dec 6 that more than $500 million moved through NEAR Intents in 24 hours, a new single-day record, and more than $1.2 billion across the last three days; the NEAR Intents account said the record followed $300M+ and $440M+ days earlier in the week."
+    },
+    {
+      "assets": [
+        "AXL"
+      ],
+      "title": "Axelar governance passes the proposal to discontinue 23 low-activity chain integrations; users on those chains have until Jan 14, 2027 to bridge out",
+      "body": "Axelar proposal 514 passed when voting closed at 7:26 AM CST on Dec 6, with about 155.5 million AXL voting yes, about 10.4 million abstaining and only a few thousand voting no or no-with-veto, per Axelarscan. The proposal discontinues 23 chain integrations, including Celestia, Sei, Scroll, Fantom, Babylon, Dymension, Neutron, Terra and Terra Classic, following May's removal of Flow, Berachain and Plume; no focus-list network is affected. Axelar said maintaining those connections required verifier infrastructure whose cost and security risk were no longer justified by volume. Assets moved through Axelar on the affected chains must be bridged elsewhere before Jan 14, 2027.",
+      "why": "Concentrating verifiers and incentives on the chains that carry volume supports Axelar's 2026 focus on institutional adoption and economic security. It also sets a hard deadline for users holding Axelar-bridged assets on the dropped chains.",
+      "tag": "Steady",
+      "tagReason": "Planned streamlining approved; no focus chain affected.",
+      "sources": [
+        {
+          "title": "Axelarscan \u00b7 Proposal 514 (passed)",
+          "href": "https://axelarscan.io/proposal/514"
+        },
+        {
+          "title": "Axelar blog \u00b7 Discontinuing 23 chain integrations",
+          "href": "https://www.axelar.network/blog/discontinuing-23-chain-integrations"
+        }
+      ],
+      "date": "Dec 6, 2026",
+      "section": "Yesterday",
+      "id": "news-20261207-2",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://axelarscan.io/proposal/514",
+      "summary": "Axelar proposal 514 passed when voting closed at 7:26 AM CST on Dec 6, with about 155.5 million AXL voting yes, about 10.4 million abstaining and only a few thousand voting no or no-with-veto, per Axelarscan."
+    },
+    {
+      "assets": [
+        "NVDA"
+      ],
+      "title": "Attorney General Blanche says the DOJ has no evidence Nvidia or Jensen Huang committed a crime; export-diversion probes of other companies continue",
+      "body": "In Sunday interviews on Dec 6 (NBC's Meet the Press, ABC's This Week and CBS's Face the Nation), Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or CEO Jensen Huang violated US criminal laws and described the company as a 'good corporate citizen' that is cooperating. He said the department has multiple investigations into companies suspected of diverting servers with Nvidia chips to China, including Megaspeed, and that Nvidia is part of those cases but not a target. Blanche added that anyone at Nvidia found to have committed a crime would be charged. CNBC noted Nvidia disclosed on Dec 4 that it is re-evaluating shipments of controlled products in Taiwan for export compliance, the same day it delayed its 10-Q citing material weaknesses in internal controls.",
+      "why": "It eases, but does not end, the legal overhang on the CEO while export-control investigations, the board's own review and the delayed 10-Q (expected by Dec 9) remain open. Crypto link: indirect only, through GPU demand from AI and mining networks and the pending crypto-mining disclosure settlement.",
+      "tag": "Steady",
+      "tagReason": "Reduces CEO legal risk; probes and filings still open.",
+      "sources": [
+        {
+          "title": "CNBC \u00b7 No evidence Huang, Nvidia committed crime",
+          "href": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "title": "NBC News \u00b7 Blanche on Meet the Press",
+          "href": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080"
+        },
+        {
+          "title": "ABC News \u00b7 Blanche on This Week",
+          "href": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+        }
+      ],
+      "date": "Dec 6, 2026",
+      "section": "Yesterday",
+      "kind": "stock",
+      "tickers": [
+        "NVDA"
+      ],
+      "source": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "summary": "In Sunday interviews on Dec 6 (NBC's Meet the Press, ABC's This Week and CBS's Face the Nation), Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or CEO Jensen Huang violated US criminal laws and described the company as a 'good corporate citizen' that is cooperating.",
+      "id": "stock-20261207-0",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00"
+    },
+    {
+      "assets": [
         "Market-wide",
         "ETH"
       ],
@@ -15077,11 +15227,42 @@
         }
       ],
       "date": "Dec 5, 2026",
-      "section": "Yesterday",
-      "id": "news-20261206-0",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "section": "Last 3 days",
+      "id": "news-20261207-3",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "summary": "On Dec 5 OpenAI and Anthropic published a joint statement saying their researchers, while testing unreleased models, separately found weaknesses in the underlying mathematics of some cryptography that protects the internet, reported them to the US government, and that the government referred to these findings in its Dec 2 announcement."
+    },
+    {
+      "assets": [
+        "HYPE",
+        "NEAR"
+      ],
+      "title": "Fidelity files S-1s for staking-enabled Hyperliquid (FHYP) and NEAR (FNEA) funds on Nasdaq",
+      "body": "Fidelity filed preliminary S-1 registration statements with the SEC on Dec 4 for the Fidelity Hyperliquid Fund (proposed ticker FHYP) and the Fidelity NEAR Fund (proposed ticker FNEA), both planned for the Nasdaq Stock Market. Each fund would hold the spot token, and coverage of the filings says each may stake up to all of its holdings, adding staking rewards for shareholders. The HYPE filing follows Fidelity's Dec 1 confirmation that it had formed a Delaware trust for the fund; Fidelity already runs bitcoin, ether and Solana ETFs and filed for a Chainlink fund last week. The registrations are not effective, so neither fund can launch or sell shares until the SEC process completes.",
+      "why": "A filing from one of the largest US fund platforms puts HYPE and NEAR on a path to regulated brokerage access, and staking inside the funds would route part of each network's stake through regulated custody. It is a first step, not an approval; timing depends on the SEC.",
+      "tag": "Rocket",
+      "tagReason": "Major issuer files for regulated, staking-enabled funds; not yet effective.",
+      "sources": [
+        {
+          "title": "The Block \u00b7 Fidelity files for NEAR and Hyperliquid ETFs",
+          "href": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+        },
+        {
+          "title": "SEC EDGAR \u00b7 Fidelity Hyperliquid Fund S-1",
+          "href": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm"
+        },
+        {
+          "title": "SEC EDGAR \u00b7 Fidelity NEAR Fund S-1",
+          "href": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm"
+        }
+      ],
+      "date": "Dec 4, 2026",
+      "section": "Last 3 days",
+      "id": "news-20261207-4",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "summary": "Fidelity filed preliminary S-1 registration statements with the SEC on Dec 4 for the Fidelity Hyperliquid Fund (proposed ticker FHYP) and the Fidelity NEAR Fund (proposed ticker FNEA), both planned for the Nasdaq Stock Market."
     },
     {
       "assets": [
@@ -15111,11 +15292,38 @@
         }
       ],
       "date": "Dec 5, 2026",
-      "section": "Yesterday",
-      "id": "news-20261206-1",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "section": "Last 3 days",
+      "id": "news-20261207-5",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
       "summary": "Binance announced a Post-Quantum Support Program with an initial commitment of at least $10 million for research, migration tools and pilots, offered technical help to listed projects that need to migrate, and said it will consolidate cold-wallet assets in batches into new addresses whose public keys have never appeared on-chain, then update its Proof of Reserves; the notice was published at 00:08 UTC on Dec 5 (6:08 PM CST Dec 4)."
+    },
+    {
+      "assets": [
+        "ETH",
+        "Market-wide"
+      ],
+      "title": "Aave clears a record $399M of liquidations in the Dec 4\u20135 crash with under $1 of bad debt; LlamaRisk raises WETH borrow-rate slope",
+      "body": "LlamaRisk's Dec 5 report on Aave's governance forum says liquidators repaid $399.1 million of debt on Aave V3 and V4 between 6 PM UTC Dec 4 and 6 AM UTC Dec 5, about 1.3 times the previous record from August 2024, with realized deficits under $1 and no previously healthy position made insolvent. It puts DeFi lending liquidations across Aave, Morpho, Spark and Compound v3 at about $700.5 million, and derivatives liquidations at $3.4-3.8 billion; ETH and its liquid-staking tokens backed 64% of Aave V3's liquidated volume. Aave earned about $6.3 million from the event, including its share of Chainlink SVR auction proceeds. LlamaRisk is raising the WETH Slope 2 borrow-rate parameter on Ethereum Core from 6% to 10% through the Risk Steward process to keep WETH liquidity available.",
+      "why": "Ethereum's largest lending market absorbed a record stress test without bad debt, a sign that core DeFi on a focus network held up while prices fell. The rate change is a routine risk response, not an incident.",
+      "tag": "Steady",
+      "tagReason": "Record stress cleared cleanly; risk tuning follows.",
+      "sources": [
+        {
+          "title": "Aave governance \u00b7 LlamaRisk crash report",
+          "href": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674"
+        },
+        {
+          "title": "OnchainBeat \u00b7 No Aave bad debt",
+          "href": "https://onchainbeat.com/news/2026/12/no-aave-bad-debt-from-record-liquidations-llamarisk-says/"
+        }
+      ],
+      "date": "Dec 5, 2026",
+      "section": "Last 3 days",
+      "id": "news-20261207-6",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674",
+      "summary": "LlamaRisk's Dec 5 report on Aave's governance forum says liquidators repaid $399.1 million of debt on Aave V3 and V4 between 6 PM UTC Dec 4 and 6 AM UTC Dec 5, about 1.3 times the previous record from August 2024, with realized deficits under $1 and no previously healthy position made insolvent."
     },
     {
       "assets": [
@@ -15156,165 +15364,11 @@
         }
       ],
       "date": "Dec 5, 2026",
-      "section": "Yesterday",
-      "id": "news-20261206-2",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "section": "Last 3 days",
+      "id": "news-20261207-7",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://x.com/NEARProtocol/status/2129243187617165360",
       "summary": "NEAR said on Dec 5 that ML-DSA post-quantum keys are available for NEAR accounts and can be rotated in one click while assets stay in place; coverage says ML-DSA key support has been on mainnet since July, so the change is the simpler rotation flow."
-    },
-    {
-      "assets": [
-        "ETH",
-        "Market-wide"
-      ],
-      "title": "Aave clears a record $399M of liquidations in the Dec 4\u20135 crash with under $1 of bad debt; LlamaRisk raises WETH borrow-rate slope",
-      "body": "LlamaRisk's Dec 5 report on Aave's governance forum says liquidators repaid $399.1 million of debt on Aave V3 and V4 between 6 PM UTC Dec 4 and 6 AM UTC Dec 5, about 1.3 times the previous record from August 2024, with realized deficits under $1 and no previously healthy position made insolvent. It puts DeFi lending liquidations across Aave, Morpho, Spark and Compound v3 at about $700.5 million, and derivatives liquidations at $3.4-3.8 billion; ETH and its liquid-staking tokens backed 64% of Aave V3's liquidated volume. Aave earned about $6.3 million from the event, including its share of Chainlink SVR auction proceeds. LlamaRisk is raising the WETH Slope 2 borrow-rate parameter on Ethereum Core from 6% to 10% through the Risk Steward process to keep WETH liquidity available.",
-      "why": "Ethereum's largest lending market absorbed a record stress test without bad debt, a sign that core DeFi on a focus network held up while prices fell. The rate change is a routine risk response, not an incident.",
-      "tag": "Steady",
-      "tagReason": "Record stress cleared cleanly; risk tuning follows.",
-      "sources": [
-        {
-          "title": "Aave governance \u00b7 LlamaRisk crash report",
-          "href": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674"
-        },
-        {
-          "title": "OnchainBeat \u00b7 No Aave bad debt",
-          "href": "https://onchainbeat.com/news/2026/12/no-aave-bad-debt-from-record-liquidations-llamarisk-says/"
-        }
-      ],
-      "date": "Dec 5, 2026",
-      "section": "Yesterday",
-      "id": "news-20261206-3",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674",
-      "summary": "LlamaRisk's Dec 5 report on Aave's governance forum says liquidators repaid $399.1 million of debt on Aave V3 and V4 between 6 PM UTC Dec 4 and 6 AM UTC Dec 5, about 1.3 times the previous record from August 2024, with realized deficits under $1 and no previously healthy position made insolvent."
-    },
-    {
-      "assets": [
-        "ALGO"
-      ],
-      "title": "Algorand opens its new Solidity compiler for early testing",
-      "body": "Algorand said on Dec 5 that its new Solidity compiler is open for early testing, inviting developers who already write Solidity to deploy on Algorand. Access is through an early-access sign-up, and the foundation said testers will help shape what ships. Algorand pitched the release around its post-quantum position; coverage notes its Falcon-based state proofs and native post-quantum accounts added in August. No general-availability date, supported Solidity version or compatibility details were published.",
-      "why": "Solidity support lowers the barrier for the largest smart-contract developer pool to build on Algorand, pairing its post-quantum positioning with familiar tooling. It is early testing, so compatibility and adoption are unproven.",
-      "tag": "Rocket",
-      "tagReason": "New developer tooling, early access only.",
-      "sources": [
-        {
-          "title": "Algorand on X \u00b7 Solidity compiler early access",
-          "href": "https://x.com/Algorand/status/2129271338074595582"
-        }
-      ],
-      "date": "Dec 5, 2026",
-      "section": "Yesterday",
-      "id": "news-20261206-4",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://x.com/Algorand/status/2129271338074595582",
-      "summary": "Algorand said on Dec 5 that its new Solidity compiler is open for early testing, inviting developers who already write Solidity to deploy on Algorand."
-    },
-    {
-      "assets": [
-        "Market-wide",
-        "ETH",
-        "HYPE"
-      ],
-      "title": "Ethereum researcher Justin Drake declares 'cryptographic war mode', saying AI found an improved classical attack on the elliptic curve behind Bitcoin and Ethereum keys; the EF tells custodians and bridges to review keys, and Coinbase calls a 'Code Red'",
-      "body": "At about 11:43 AM CST on Dec 3, Ethereum Foundation researcher Justin Drake wrote that secp256k1, the curve that signs Bitcoin, Ethereum and Hyperliquid transactions, 'can no longer be considered unconditionally safe' because 'frontier mathematical superintelligence' has found an improved classical attack on elliptic-curve discrete log, with the pairing curves BLS12-381 and BN254 even more exposed. He said the attack's runtime is not public and called his estimate (security possibly falling from 128 toward about 85 bits) a speculative best guess; no AI lab or government agency has confirmed the attack, and the Dec 2 US agency statement said recent advances pose no immediate, widespread threat. Drake said holders with under $10 million need not act, while custodians should put cold storage in 'bunker mode' by rotating to fresh addresses and migrate within about 8-12 weeks. The Ethereum Foundation amplified the post, saying everyday users need not act but custodians, bridge operators and security councils should review key management now. Coinbase CEO Brian Armstrong declared a company-wide 'Code Red' on post-quantum protections through year-end, saying there is no immediate threat and most Bitcoin it custodies sits on addresses with undisclosed public keys; Binance said there is no public evidence major chains' cryptography is broken.",
-      "why": "If the claim holds, the risk is no longer only a future quantum computer: exposed public keys at exchanges, bridges and multisigs become the near-term targets, and every focus network using secp256k1 or BLS needs a faster migration plan. Until the attack is published, treat the timeline as one researcher's estimate; the confirmed facts are the industry's responses.",
-      "tag": "Yikes",
-      "tagReason": "Unconfirmed claim of weakened signature security; custodians told to act.",
-      "sources": [
-        {
-          "title": "Justin Drake on X \u00b7 'Cryptographic war mode'",
-          "href": "https://x.com/drakefjustin/status/2128545577956782355"
-        },
-        {
-          "title": "Ethereum Foundation on X \u00b7 Custodians should review key management",
-          "href": "https://x.com/ethereumfndn/status/2128548783864603050"
-        },
-        {
-          "title": "Brian Armstrong on X \u00b7 Coinbase Code Red note",
-          "href": "https://x.com/brian_armstrong/status/2128548577576104301"
-        },
-        {
-          "title": "Unchained \u00b7 No lab or agency has confirmed the attack",
-          "href": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
-        },
-        {
-          "title": "Decrypt \u00b7 Coinbase Code Red",
-          "href": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
-        }
-      ],
-      "date": "Dec 3, 2026",
-      "section": "Last 3 days",
-      "id": "news-20261206-5",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://x.com/drakefjustin/status/2128545577956782355",
-      "summary": "At about 11:43 AM CST on Dec 3, Ethereum Foundation researcher Justin Drake wrote that secp256k1, the curve that signs Bitcoin, Ethereum and Hyperliquid transactions, 'can no longer be considered unconditionally safe' because 'frontier mathematical superintelligence' has found an improved classical attack on elliptic-curve discrete log, with the pairing curves BLS12-381 and BN254 even more exposed."
-    },
-    {
-      "assets": [
-        "HYPE",
-        "NEAR"
-      ],
-      "title": "Fidelity files S-1s for staking-enabled Hyperliquid (FHYP) and NEAR (FNEA) funds on Nasdaq",
-      "body": "Fidelity filed preliminary S-1 registration statements with the SEC on Dec 4 for the Fidelity Hyperliquid Fund (proposed ticker FHYP) and the Fidelity NEAR Fund (proposed ticker FNEA), both planned for the Nasdaq Stock Market. Each fund would hold the spot token, and coverage of the filings says each may stake up to all of its holdings, adding staking rewards for shareholders. The HYPE filing follows Fidelity's Dec 1 confirmation that it had formed a Delaware trust for the fund; Fidelity already runs bitcoin, ether and Solana ETFs and filed for a Chainlink fund last week. The registrations are not effective, so neither fund can launch or sell shares until the SEC process completes.",
-      "why": "A filing from one of the largest US fund platforms puts HYPE and NEAR on a path to regulated brokerage access, and staking inside the funds would route part of each network's stake through regulated custody. It is a first step, not an approval; timing depends on the SEC.",
-      "tag": "Rocket",
-      "tagReason": "Major issuer files for regulated, staking-enabled funds; not yet effective.",
-      "sources": [
-        {
-          "title": "The Block \u00b7 Fidelity files for NEAR and Hyperliquid ETFs",
-          "href": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
-        },
-        {
-          "title": "SEC EDGAR \u00b7 Fidelity Hyperliquid Fund S-1",
-          "href": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm"
-        },
-        {
-          "title": "SEC EDGAR \u00b7 Fidelity NEAR Fund S-1",
-          "href": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm"
-        }
-      ],
-      "date": "Dec 4, 2026",
-      "section": "Last 3 days",
-      "id": "news-20261206-6",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-      "summary": "Fidelity filed preliminary S-1 registration statements with the SEC on Dec 4 for the Fidelity Hyperliquid Fund (proposed ticker FHYP) and the Fidelity NEAR Fund (proposed ticker FNEA), both planned for the Nasdaq Stock Market."
-    },
-    {
-      "assets": [
-        "SOL"
-      ],
-      "title": "Anza publishes Solana's post-quantum plan: multi-scheme keys, a larger transaction limit by March 31, and consensus-level protection by end of 2027; Apollo-linked credit fund and Canton Coin arrive on Solana",
-      "body": "Following Solana's early-Dec 3 commitment covered yesterday, Anza's write-up added new detail: users will be able to register keys for several signature schemes so the protocol can switch if one fails without anyone moving funds, and the transaction size limit (already raised to 4,096 bytes) will rise again with the March 31, 2027 deployment. Anza said a post-quantum cluster will be made public next and that Phase 2, replacing the cryptography validators use for consensus, is planned for mainnet by the end of 2027; programs that verify signatures themselves, such as bridges, will need their own upgrade path. Also on Dec 3, Superstate launched APRIME on Solana, a fund dedicated to Apollo's $35 billion AMAPS structured-credit program, and Canton Network's CC token went live on Solana via Sunrise and LayerZero. Solana said 1.28 million wallets now hold tokenized real-world assets, and the Solana Foundation joined Hong Kong's private-sector Tokenized Securities Framework.",
-      "why": "Phase 2 by end of 2027 gives Solana a full timeline, not just asset protection, and multi-scheme keys hedge against any one post-quantum scheme breaking. The institutional listings show tokenization keeps landing on Solana despite the security debate.",
-      "tag": "Rocket",
-      "tagReason": "Concrete two-phase plan plus new institutional assets.",
-      "sources": [
-        {
-          "title": "Anza blog \u00b7 Solana's post-quantum path",
-          "href": "https://www.anza.xyz/blog/solanas-post-quantum-path-in-the-ai-era"
-        },
-        {
-          "title": "Solana on X \u00b7 Superstate APRIME",
-          "href": "https://x.com/solana/status/2128507304484225086"
-        },
-        {
-          "title": "Solana on X \u00b7 Canton Coin on Solana",
-          "href": "https://x.com/solana/status/2128524846967787978"
-        },
-        {
-          "title": "Solana Foundation on X \u00b7 Hong Kong framework",
-          "href": "https://x.com/SolanaFndn/status/2128657526627639350"
-        }
-      ],
-      "date": "Dec 3, 2026",
-      "section": "Last 3 days",
-      "id": "news-20261206-7",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://www.anza.xyz/blog/solanas-post-quantum-path-in-the-ai-era",
-      "summary": "Following Solana's early-Dec 3 commitment covered yesterday, Anza's write-up added new detail: users will be able to register keys for several signature schemes so the protocol can switch if one fails without anyone moving funds, and the transaction size limit (already raised to 4,096 bytes) will rise again with the March 31, 2027 deployment."
     },
     {
       "assets": [
@@ -15341,44 +15395,10 @@
       ],
       "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-8",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "news-20261207-8",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://x.com/StellarOrg/status/2128955685325119924",
       "summary": "In a Dec 4 update, SDF CTO Nicolas Barry said Stage 2 of Stellar's Quantum Preparedness Plan, ML-DSA post-quantum signers for every classic account without changing the address or moving balances, now targets Q1 2027 instead of the end of 2027 set in June."
-    },
-    {
-      "assets": [
-        "ETH"
-      ],
-      "title": "Ethereum turns to post-quantum execution: pq-devnet-2 targets Dec 8 with 65,536 validators, FOCIL leaves Hegota, and Kohaku private transactions go live in Ambire",
-      "body": "On Dec 3 FOCIL co-author Thomas Thiery withdrew support for including the inclusion-list design in the Hegota fork so developers can focus on post-quantum and post-AI security, and early Dec 4 Vitalik Buterin outlined an execution-layer path built on EIP-8141 (Frames) with a leanSPHINCS signature frame. On Dec 4 client teams targeted Dec 8 for pq-devnet-2, a post-quantum test network with 65,536 validators across 182 nodes using leanXMSS hash-based signatures, per the ethPandaOps spec. The Ethereum Foundation also showed Kohaku private transactions live in the Ambire wallet, while Buterin noted quantum-safe privacy will take longer because PQ proofs cost far more gas. No revised Hegota scope or mainnet dates have been published.",
-      "why": "Dropping a headline EIP and testing PQ validator signatures at near-real scale show Ethereum rebuilding its roadmap around signature migration. Devnet results and core-dev agreement decide what reaches mainnet.",
-      "tag": "Rocket",
-      "tagReason": "Concrete PQ testing; scope still being set.",
-      "sources": [
-        {
-          "title": "ethPandaOps \u00b7 pq-devnet-2 spec",
-          "href": "https://notes.ethereum.org/@ethpandaops/pq-devnet-2"
-        },
-        {
-          "title": "Crypto Times \u00b7 Dec 8 target",
-          "href": "https://www.cryptotimes.io/2026/12/04/ethereums-post-quantum-devnet-targets-december-8-launch-with-65536-validators/"
-        },
-        {
-          "title": "soispoke on X \u00b7 Withdrawing FOCIL from Hegota",
-          "href": "https://x.com/soispoke/status/2128545770865655841"
-        },
-        {
-          "title": "Ethereum Foundation on X \u00b7 Kohaku in Ambire",
-          "href": "https://x.com/ethereumfndn/status/2128868022509293783"
-        }
-      ],
-      "date": "Dec 3\u20134, 2026",
-      "section": "Last 3 days",
-      "id": "news-20261206-9",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://notes.ethereum.org/@ethpandaops/pq-devnet-2",
-      "summary": "On Dec 3 FOCIL co-author Thomas Thiery withdrew support for including the inclusion-list design in the Hegota fork so developers can focus on post-quantum and post-AI security, and early Dec 4 Vitalik Buterin outlined an execution-layer path built on EIP-8141 (Frames) with a leanSPHINCS signature frame."
     },
     {
       "assets": [
@@ -15405,73 +15425,69 @@
       ],
       "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-10",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "news-20261207-9",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://x.com/HyperliquidX/status/2128757622732197970",
       "summary": "Early on Dec 4 (about 1:45 AM CST) Hyperliquid said the L1 is transitioning to post-quantum cryptography as a top priority, noting it relies on secp256k1 ECDSA for user and validator signatures and that HyperBFT uses no BLS-style aggregation, which it says simplifies migration; a technical proposal is expected in Q1 2027, followed by testnet and mainnet."
     },
     {
       "assets": [
-        "XRP"
+        "ETH"
       ],
-      "title": "Ripple speeds up XRPL quantum safety: '2028 is no longer soon enough', with one-time-key protections fast-tracked and details promised by year-end",
-      "body": "Ripple CEO Brad Garlinghouse said late on Dec 3 that Ripple is accelerating its commitment to make XRP quantum-safe, calling it a top priority for 2027 and saying more on what that looks like will come by the end of the year. He noted XRPL accounts can already change keys without changing addresses and that post-quantum signatures are running on a test network built with the XRPL community. Earlier that day Ripple's J. Ayo Akinyele said Ripple will fast-track a contingency plan using one-time keys to protect accounts, benchmark ML-DSA and hash-based SLH-DSA (ML-DSA is already implemented on AlphaNet), explore hybrid schemes and crypto agility, and assess validator, consensus and network-layer readiness. He stressed there is no public evidence of a practical break of 256-bit elliptic-curve cryptography; a final scheme still has to go through the amendment process.",
-      "why": "XRPL accounts use secp256k1 or Ed25519, so a faster timeline matters for holders and institutions using the ledger. Any change needs validator approval as an amendment, which recently stalled the lending upgrade, so the year-end plan is the next proof point.",
-      "tag": "Steady",
-      "tagReason": "Faster commitment; scheme and dates still to come.",
+      "title": "Ethereum's post-quantum work moves to testing: pq-devnet-2 targets Dec 8 with 65,536 validators, and Kohaku private transactions go live in Ambire",
+      "body": "Early on Dec 4 Vitalik Buterin outlined an execution-layer path to post-quantum signatures built on EIP-8141 (Frames) with a leanSPHINCS signature frame, letting users migrate to quantum-safe accounts without a separate hard fork. On Dec 4 client teams targeted Dec 8 for pq-devnet-2, a post-quantum test network with 65,536 validators across 182 nodes using leanXMSS hash-based signatures, per the ethPandaOps spec. The Ethereum Foundation also showed Kohaku private transactions live in the Ambire wallet, while Buterin noted quantum-safe privacy will take longer because post-quantum proofs cost far more gas. No revised Hegota scope or mainnet dates have been published.",
+      "why": "Testing post-quantum validator signatures at near-real scale shows Ethereum rebuilding its roadmap around signature migration, a need sharpened by the Dec 6 BN254 warning. Devnet results and core-dev agreement decide what reaches mainnet.",
+      "tag": "Rocket",
+      "tagReason": "Concrete PQ testing; scope still being set.",
       "sources": [
         {
-          "title": "Brad Garlinghouse on X \u00b7 Accelerating XRP quantum safety",
-          "href": "https://x.com/bgarlinghouse/status/2128639787938492692"
+          "title": "ethPandaOps \u00b7 pq-devnet-2 spec",
+          "href": "https://notes.ethereum.org/@ethpandaops/pq-devnet-2"
         },
         {
-          "title": "J. Ayo Akinyele on X \u00b7 XRPL PQ priorities",
-          "href": "https://x.com/ja_akinyele/status/2128372090474525085"
+          "title": "Crypto Times \u00b7 Dec 8 target",
+          "href": "https://www.cryptotimes.io/2026/12/04/ethereums-post-quantum-devnet-targets-december-8-launch-with-65536-validators/"
         },
         {
-          "title": "Ripple Insights \u00b7 Post-quantum readiness on XRPL",
-          "href": "https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/"
+          "title": "soispoke on X \u00b7 Withdrawing FOCIL from Hegota",
+          "href": "https://x.com/soispoke/status/2128545770865655841"
         }
       ],
-      "date": "Dec 3, 2026",
+      "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-11",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://x.com/bgarlinghouse/status/2128639787938492692",
-      "summary": "Ripple CEO Brad Garlinghouse said late on Dec 3 that Ripple is accelerating its commitment to make XRP quantum-safe, calling it a top priority for 2027 and saying more on what that looks like will come by the end of the year."
+      "id": "news-20261207-10",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://notes.ethereum.org/@ethpandaops/pq-devnet-2",
+      "summary": "Early on Dec 4 Vitalik Buterin outlined an execution-layer path to post-quantum signatures built on EIP-8141 (Frames) with a leanSPHINCS signature frame, letting users migrate to quantum-safe accounts without a separate hard fork."
     },
     {
       "assets": [
-        "SOL"
+        "Market-wide"
       ],
-      "title": "Allfunds Blockchain admits 29 tokenized funds from 22 managers, including Fidelity International, Schroders and State Street, to its Solana-based Project Harmonia",
-      "body": "Allfunds Blockchain admitted 29 tokenized funds from 22 asset managers to Project Harmonia, its joint initiative with the Solana Foundation that links tokenized funds to Solana and to Allfunds' distribution network of more than 3,300 institutions and \u20ac1.9 trillion in assets. The first cohort includes AllianceBernstein, Baillie Gifford, Fidelity International, Franklin Templeton, Hamilton Lane, Janus Henderson, Schroders, State Street and Wellington, across money-market, fixed-income, private-credit and multi-asset strategies. The request for proposals drew more than 150 responses. Funds are admitted, not yet live; launch is reported for Q1 2027.",
-      "why": "It is one of the largest groups of traditional managers committing tokenized funds to Solana distribution at once, aimed at the fragmentation that has limited tokenized funds' reach. The test is live issuance and onchain use next year.",
-      "tag": "Rocket",
-      "tagReason": "Large manager cohort; funds not yet live.",
+      "title": "Kraken parent Payward wins conditional OCC approval to charter a national trust bank",
+      "body": "Payward, the parent company of the Kraken exchange, said on Dec 4 that the US Office of the Comptroller of the Currency granted conditional approval to charter a national trust bank, Payward National Trust Company. Coverage says the bank would provide fiduciary custody of digital assets for institutional clients under federal oversight. The approval is conditional, so Payward must meet the OCC's requirements before the bank opens, and no launch date was given. Kraken amplified the announcement on its official account the same day.",
+      "why": "A federally chartered custody arm at a top-tier exchange widens regulated access to the assets on the focus list, adding to the bank-charter trend among crypto firms. It is a conditional approval, not an operating bank.",
+      "tag": "Steady",
+      "tagReason": "Regulatory milestone; conditional, no launch date.",
       "sources": [
         {
-          "title": "Ledger Insights \u00b7 22 managers in Harmonia",
-          "href": "https://www.ledgerinsights.com/fidelity-schroders-state-street-among-22-managers-in-allfunds-solana-tokenized-fund-venture/"
-        },
-        {
-          "title": "Crypto Briefing \u00b7 Allfunds picks Solana",
-          "href": "https://cryptobriefing.com/allfunds-blockchain-solana-harmonia-fund-distribution/"
+          "title": "Kraken on X \u00b7 Payward OCC conditional approval",
+          "href": "https://x.com/krakenfx/status/2128982572868792598"
         }
       ],
-      "date": "Dec 2\u20134, 2026 (reported)",
+      "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-12",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://www.ledgerinsights.com/fidelity-schroders-state-street-among-22-managers-in-allfunds-solana-tokenized-fund-venture/",
-      "summary": "Allfunds Blockchain admitted 29 tokenized funds from 22 asset managers to Project Harmonia, its joint initiative with the Solana Foundation that links tokenized funds to Solana and to Allfunds' distribution network of more than 3,300 institutions and \u20ac1.9 trillion in assets."
+      "id": "news-20261207-11",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://x.com/krakenfx/status/2128982572868792598",
+      "summary": "Payward, the parent company of the Kraken exchange, said on Dec 4 that the US Office of the Comptroller of the Currency granted conditional approval to charter a national trust bank, Payward National Trust Company."
     },
     {
       "assets": [
         "ICP"
       ],
-      "title": "ICPSwap discloses a roughly 6,200 ICP exploit and pauses swaps (losses to be covered) as UNDP teams start building on Internet Computer Cloud Engines",
-      "body": "ICPSwap, an independent DEX on the Internet Computer, said on Dec 4 that an exploit on Dec 2 cost slightly over 6,000 ICP, about 6,227 ICP from 21 pools by on-chain tracing (roughly $11,600), and that its team will cover the losses. Its fix rejects zero-output swaps, which had moved pool state without charging the caller; swaps stay suspended pending a fresh audit and withdrawals were expected to reopen within 48-72 hours, which had not been announced as of Dec 5. ICPSwap is not run by DFINITY and the ICP protocol was not affected. Separately, DFINITY said on Dec 3-5 that four UNDP SDG Blockchain Accelerator teams, in T\u00fcrkiye, Pakistan, the State of Palestine and Cabo Verde, are building AI public-sector tools on Cloud Engines.",
+      "title": "ICPSwap discloses a roughly 6,200 ICP exploit and pauses swaps (losses to be covered); DFINITY highlights UNDP teams building on Cloud Engines",
+      "body": "ICPSwap, an independent DEX on the Internet Computer, said on Dec 4 that an exploit on Dec 2 cost slightly over 6,000 ICP, about 6,227 ICP from 21 pools by on-chain tracing (roughly $11,600), and that its team will cover the losses. Its fix rejects zero-output swaps, which had moved pool state without charging the caller; swaps stay suspended pending a fresh audit, and the 48-72 hour withdrawal reopening it estimated had not been confirmed in our checks through Dec 6. ICPSwap is not run by DFINITY and the ICP protocol was not affected. Separately, DFINITY said on Dec 4-5 that four UNDP SDG Blockchain Accelerator teams, in T\u00fcrkiye, Pakistan, the State of Palestine and Cabo Verde, are building AI public-sector tools on Cloud Engines.",
       "why": "The loss is small, but ICPSwap is one of ICP's main liquidity venues, so paused swaps hurt ecosystem DeFi in a weak week, while the UNDP pilots keep the sovereign-cloud pitch moving. Watch ICPSwap's withdrawal reopening and audit.",
       "tag": "Yikes",
       "tagReason": "Application-layer exploit and paused DEX; losses to be covered.",
@@ -15497,10 +15513,10 @@
           "href": "https://x.com/dfinity/status/2129159629385142628"
         }
       ],
-      "date": "Dec 3\u20135, 2026",
+      "date": "Dec 4\u20135, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-13",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "news-20261207-12",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://theweatherreport.ai/incidents/2026-12-04-icpswap/",
       "summary": "ICPSwap, an independent DEX on the Internet Computer, said on Dec 4 that an exploit on Dec 2 cost slightly over 6,000 ICP, about 6,227 ICP from 21 pools by on-chain tracing (roughly $11,600), and that its team will cover the losses."
     },
@@ -15525,8 +15541,8 @@
       ],
       "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-14",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "news-20261207-13",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://x.com/hydration_net/status/2128924773296287792",
       "summary": "Hydration said late on Dec 4 that it is fully operational after the Dec 3 exploit, with only the apyUSD market still paused pending settlement of bad debt."
     },
@@ -15548,66 +15564,32 @@
       ],
       "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-15",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "news-20261207-14",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://x.com/axelar/status/2128897127975719106",
       "summary": "Axelar said on Dec 4 that Paxos's PAX Gold (PAXG), a token backed one-for-one by a fine troy ounce of London Good Delivery gold, is live on the XRP Ledger through Axelar."
     },
     {
       "assets": [
-        "SUI"
+        "ALGO"
       ],
-      "title": "Sui accelerates its post-quantum roadmap: address aliases for key rotation and ML-DSA signing, including multisig, are 'coming soon'",
-      "body": "Sui said on Dec 3 that, in line with NSA guidance, it is accelerating its roadmap to a quantum- and AI-safe network. The first user-account changes are address aliases, which rotate keys without changing the account, and ML-DSA transaction signing with quantum-resistant signatures, including in multisig. Sui said ML-DSA-65 went live on testnet in November and mainnet follows 'in the coming months', and that recovery phrases and addresses stay the same. Upgrades to core protocols with next-generation cryptography are planned after that; no specific dates were given.",
-      "why": "Key rotation without address changes is what custodians need if public-key exposure becomes the risk, so this is the most practical near-term step. The lack of a mainnet date leaves timing open.",
-      "tag": "Steady",
-      "tagReason": "Useful features, no mainnet date.",
+      "title": "Algorand opens its new Solidity compiler for early testing",
+      "body": "Algorand said on Dec 5 that its new Solidity compiler is open for early testing, inviting developers who already write Solidity to deploy on Algorand. Access is through an early-access sign-up, and the foundation said testers will help shape what ships. Algorand pitched the release around its post-quantum position; coverage notes its Falcon-based state proofs and native post-quantum accounts added in August. No general-availability date, supported Solidity version or compatibility details were published.",
+      "why": "Solidity support lowers the barrier for the largest smart-contract developer pool to build on Algorand, pairing its post-quantum positioning with familiar tooling. It is early testing, so compatibility and adoption are unproven.",
+      "tag": "Rocket",
+      "tagReason": "New developer tooling, early access only.",
       "sources": [
         {
-          "title": "Sui on X \u00b7 Accelerated PQ roadmap",
-          "href": "https://x.com/SuiNetwork/status/2128522046774927737"
-        },
-        {
-          "title": "Sui on X \u00b7 ML-DSA-65 on testnet",
-          "href": "https://x.com/SuiNetwork/status/2128488498353320139"
+          "title": "Algorand on X \u00b7 Solidity compiler early access",
+          "href": "https://x.com/Algorand/status/2129271338074595582"
         }
       ],
-      "date": "Dec 3, 2026",
+      "date": "Dec 5, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-16",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://x.com/SuiNetwork/status/2128522046774927737",
-      "summary": "Sui said on Dec 3 that, in line with NSA guidance, it is accelerating its roadmap to a quantum- and AI-safe network."
-    },
-    {
-      "assets": [
-        "AXL"
-      ],
-      "title": "Axelar proposes cutting 23 low-activity chain integrations; the vote closes Dec 6 and affected users would have until Jan 14 to bridge out",
-      "body": "Axelar published a governance proposal on Dec 3 to discontinue 23 chain integrations that have not generated meaningful volume, following May's approved removal of Flow, Berachain and Plume. The list includes Celestia, Sei, Scroll, Fantom, Babylon, Dymension, Neutron, Terra and Terra Classic, among others; no focus-list network is on it. Axelar says maintaining the connections requires verifier infrastructure whose cost and security risk are no longer justified, in line with a 2026 roadmap focused on institutional adoption and economic security. Voting closes Dec 6 at 7:26 AM CST (13:26 UTC), and if it passes, assets moved through Axelar on those chains must be bridged elsewhere before Jan 14, 2027.",
-      "why": "Fewer connections concentrate verifier incentives and security on the chains that carry volume, which should help AXL's economics. It also narrows Axelar's reach after it recently added HyperEVM, and users on affected chains face a hard bridging deadline.",
-      "tag": "Steady",
-      "tagReason": "Streamlining; no focus chain affected.",
-      "sources": [
-        {
-          "title": "Axelar blog \u00b7 Discontinuing 23 chain integrations",
-          "href": "https://www.axelar.network/blog/discontinuing-23-chain-integrations"
-        },
-        {
-          "title": "Axelar on X \u00b7 Governance proposal",
-          "href": "https://x.com/axelar/status/2128529856870707490"
-        },
-        {
-          "title": "Axelarscan \u00b7 Proposal 514",
-          "href": "https://axelarscan.io/proposal/514"
-        }
-      ],
-      "date": "Dec 3, 2026",
-      "section": "Last 3 days",
-      "id": "news-20261206-17",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "source": "https://www.axelar.network/blog/discontinuing-23-chain-integrations",
-      "summary": "Axelar published a governance proposal on Dec 3 to discontinue 23 chain integrations that have not generated meaningful volume, following May's approved removal of Flow, Berachain and Plume."
+      "id": "news-20261207-15",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
+      "source": "https://x.com/Algorand/status/2129271338074595582",
+      "summary": "Algorand said on Dec 5 that its new Solidity compiler is open for early testing, inviting developers who already write Solidity to deploy on Algorand."
     },
     {
       "assets": [
@@ -15630,8 +15612,8 @@
       ],
       "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "news-20261206-18",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "news-20261207-16",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "source": "https://x.com/anza_xyz/status/2128817845119451295",
       "summary": "Anza said on Dec 4 that SIMD-0599, which removes stake accounts with no effective or activating stake from the epoch rewards calculation, is live on Solana mainnet as of epoch 1105, cutting the accounts scanned and memory used at epoch boundaries."
     },
@@ -15660,8 +15642,8 @@
       ],
       "date": "Dec 4, 2026",
       "section": "Last 3 days",
-      "id": "stock-20261206-0",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "stock-20261207-1",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "kind": "stock",
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
       "summary": "Nvidia filed a notice of late filing with the SEC on Dec 4 saying it could not file its Form 10-Q for the quarter ended Oct 25, 2026 on time.",
@@ -15692,8 +15674,8 @@
       ],
       "source": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/",
       "summary": "AMD said on Dec 4 that chair and CEO Lisa Su joined the groundbreaking of TSMC's fifth advanced fab in Arizona and the expansion of TSMC Arizona's South Campus in Phoenix.",
-      "id": "stock-20261206-1",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00"
+      "id": "stock-20261207-2",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00"
     },
     {
       "assets": [
@@ -15722,8 +15704,8 @@
       ],
       "source": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
       "summary": "Korean and Taiwanese trade press reported on Dec 3-4 that Amazon is working with Samsung Electronics and SK Hynix on HBM4 and HBM4E high-bandwidth memory for Trainium4, its next AI accelerator due in the second half of 2027.",
-      "id": "stock-20261206-2",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00"
+      "id": "stock-20261207-3",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00"
     },
     {
       "assets": [
@@ -15750,78 +15732,18 @@
       ],
       "date": "Dec 3, 2026",
       "section": "Last 3 days",
-      "id": "stock-20261206-3",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
+      "id": "stock-20261207-4",
+      "tagReviewedAt": "2026-12-07T04:20:00-06:00",
       "kind": "stock",
       "source": "https://driveteslacanada.ca/news/tesla-shareholders-reelect-musk-denholm-straubel-board/",
       "summary": "At Tesla's annual meeting at Gigafactory Texas on Dec 3, shareholders re-elected Elon Musk, board chair Robyn Denholm and JB Straubel to three-year terms and approved the advisory say-on-pay vote and PwC as auditor, all on a preliminary basis with final vote counts not yet published.",
       "tickers": [
         "TSLA"
       ]
-    },
-    {
-      "assets": [
-        "AMZN"
-      ],
-      "title": "Amazon Leo orders 120 more New Glenn launches from Blue Origin starting in 2029",
-      "body": "Amazon said on Dec 3 that Amazon Leo has booked 120 additional New Glenn launches from Blue Origin beginning in 2029, 50 on the standard 7x2 rocket and 70 on the larger 9x4 version, with dedicated launch and manufacturing infrastructure on Florida's Space Coast. The capacity is meant to deploy more than 5,000 next-generation Leo Gen 2 and direct-to-device satellites. CNBC called it the largest single launch purchase on record. Deployment depends on New Glenn's flight cadence.",
-      "why": "It secures long-run launch capacity for Amazon's satellite internet business, which competes with Starlink, and deepens a related-party tie to Jeff Bezos's Blue Origin. Crypto link: none direct.",
-      "tag": "Steady",
-      "tagReason": "Long-dated capacity deal; execution risk on cadence.",
-      "sources": [
-        {
-          "title": "About Amazon \u00b7 Leo and Blue Origin",
-          "href": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
-        },
-        {
-          "title": "CNBC \u00b7 120 New Glenn launches",
-          "href": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"
-        }
-      ],
-      "date": "Dec 3, 2026",
-      "section": "Last 3 days",
-      "id": "stock-20261206-4",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "kind": "stock",
-      "source": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
-      "summary": "Amazon said on Dec 3 that Amazon Leo has booked 120 additional New Glenn launches from Blue Origin beginning in 2029, 50 on the standard 7x2 rocket and 70 on the larger 9x4 version, with dedicated launch and manufacturing infrastructure on Florida's Space Coast.",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "assets": [
-        "META"
-      ],
-      "title": "Meta launches Muse Charm, a $299 pocket AI-agent device built around its Muse assistant",
-      "body": "Meta launched Muse Charm on Dec 3 in the US for $299: a keychain-sized device with a 2-inch OLED screen, cameras, fingerprint button, Wi-Fi, Bluetooth and 5G, and up to a day of battery, built to run its Muse AI agent and notetaker hands-free. The initial run is limited and sold through Meta Lab stores and the Muse app. Meta also expanded Muse to Brazil in Portuguese. Demand for standalone AI hardware is unproven.",
-      "why": "It is Meta's first dedicated AI-agent device beyond its glasses, testing whether consumers want hardware for agents. Crypto link: none.",
-      "tag": "Steady",
-      "tagReason": "New product; demand unproven.",
-      "sources": [
-        {
-          "title": "Meta Newsroom \u00b7 Meet Muse Charm",
-          "href": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
-        },
-        {
-          "title": "CNBC \u00b7 $299 price",
-          "href": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
-        }
-      ],
-      "date": "Dec 3, 2026",
-      "section": "Last 3 days",
-      "id": "stock-20261206-5",
-      "tagReviewedAt": "2026-12-06T04:20:00-06:00",
-      "kind": "stock",
-      "source": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-      "summary": "Meta launched Muse Charm on Dec 3 in the US for $299: a keychain-sized device with a 2-inch OLED screen, cameras, fingerprint button, Wi-Fi, Bluetooth and 5G, and up to a day of battery, built to run its Muse AI agent and notetaker hands-free.",
-      "tickers": [
-        "META"
-      ]
     }
   ],
   "researchSummary": {
-    "body": "Dec 5 was the post-quantum scare's second day. OpenAI and Anthropic confirmed their models found weaknesses in some deployed cryptography, without naming the schemes and saying NIST's PQ standards are unaffected, while OpenAI denied a rumored P=BQP proof that fed a sharp selloff. Exchanges responded with money and wallet hygiene (Binance's $10M+ program and cold-wallet moves, OKX's proposed fund), and NEAR, Sui, Hedera, Bittensor and Algorand pointed users to live or imminent PQ tools. Aave cleared a record $399M of liquidations without bad debt, and no focus-network protocol incident was reported; Fear & Greed sits at 8/100. Watch Axelar's Dec 6 vote, ICPSwap's reopening, pq-devnet-2 and Render's RNP-025 result on Dec 8.",
+    "body": "The AI-cryptography story turned practical on Dec 6: the Ethereum Foundation declared the BN254 curve insecure against classical attackers and told Tornado Cash users to withdraw over the coming weeks, while stressing Ethereum L1 and ordinary wallets are safe. That follows the Dec 5 OpenAI\u2013Anthropic confirmation of weaknesses in some deployed cryptography and a week in which most focus networks published or accelerated post-quantum plans, from Stellar's Q1 2027 signers to NEAR's one-click key rotation. Institutional threads continued with Fidelity's HYPE and NEAR fund filings (Dec 4) and Kraken parent Payward's conditional OCC trust charter, and NEAR Intents set a $500M+ daily record. Axelar's vote to drop 23 low-volume chains passed, and no focus-network protocol incident was reported; Fear & Greed is at 6/100. Watch pq-devnet-2 and Render's RNP-025 result on Dec 8, FIP.17 on Dec 7 and responses from BN254-dependent rollups and bridges.",
     "sentiment": "Mixed",
     "counts": {
       "Positive": 6,
@@ -15831,11 +15753,11 @@
       "Not enough data": 8
     },
     "windowDays": 7,
-    "asOf": "2026-12-06T04:11:49-06:00",
+    "asOf": "2026-12-07T04:09:54-06:00",
     "disclaimer": "Not financial advice. Editorial fundamentals news only, not measured social sentiment or a price signal.",
-    "title": "Research summary \u00b7 Dec 3\u20135, 2026",
-    "window": "Dec 3\u20135, 2026",
-    "derivedAt": "2026-12-06T04:20:00-06:00"
+    "title": "Research summary \u00b7 Dec 4\u20136, 2026",
+    "window": "Dec 4\u20136, 2026",
+    "derivedAt": "2026-12-07T04:20:00-06:00"
   },
   "brand": {
     "name": "Crypto Watchlist",
@@ -16950,7 +16872,7 @@
       "cryptoLink": "Tesla's Q3 2026 10-Q shows digital assets of $962 million at Sep 30, 2026, mostly 11,509 bitcoin acquired for $386 million, and the company booked a $288 million mark-to-market gain on its bitcoin in the quarter.",
       "newsSentiment": {
         "label": "Mixed",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [
         {
@@ -17011,7 +16933,7 @@
       "cryptoLink": "Since April 2026, Meta has paid select creators in Colombia and the Philippines in Circle's USDC on Solana or Polygon via Stripe. It is not issuing its own stablecoin.",
       "newsSentiment": {
         "label": "Mixed",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [],
       "riskFlags": {
@@ -17062,7 +16984,7 @@
       "cryptoLink": "Google Cloud offers Universal Ledger, a managed, permissioned distributed ledger for tokenizing commercial bank money and securities and for wholesale payments.",
       "newsSentiment": {
         "label": "Positive",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [
         {
@@ -17119,11 +17041,11 @@
       "name": "NVIDIA Corporation",
       "sector": "AI chips & accelerated computing",
       "overview": "Nvidia designs the GPUs, CPUs, networking and software that run most AI training and inference. Nvidia announced on Nov 12 that Jensen Huang had resigned as president, CEO and director, effective Nov 11; on Nov 23 the board unanimously reinstated him as president, CEO and director, with Harvey C. Jones remaining chair and Colette Kress back to CFO only. An independent board investigation into reports that he was the target of a foreign intelligence effort, a new National Security and Export Control Committee, the SEC accounting review reported by Reuters and export-control probes continue. Record Q3 results and Vera Rubin systems in Azure support the product cycle.",
-      "researchSummary": "Huang's reinstatement on Nov 23 removes the leadership vacuum, and the board says US government input found no national-security risk. Legal scrutiny remains wide, including the board's own investigation, the SEC accounting review and export-control inquiries, so governance stays the main watch item. No direct crypto link. A Nov 25 Washington Post report found export-banned B300 servers still offered in Shenzhen. On Nov 26 the WSJ reported Nvidia paused server shipments to four Southeast Asian countries pending export-rule checks, and a $290M settlement of the 2018 crypto-mining disclosure suit awaits court approval. On Nov 27 Bloomberg traced restricted Blackwell servers to a Shanghai site tied to Megaspeed's founder, adding to export-control scrutiny. Huang faces a closed-door House interview on Dec 1 and a public Senate Banking hearing on Dec 3. On Nov 30 Nvidia said partners plan more than 200,000 of its GPUs in Israel, phased through 2030. On Dec 1 Huang completed a roughly 12-hour closed-door House interview on export controls and governance. On Dec 2 Nvidia introduced Vera RTX Pro servers built on its Arm-based Vera CPUs. On Dec 4 Nvidia missed its 10-Q deadline, citing material weaknesses in internal controls tied to senior-management disclosures, and expects to file by Dec 9.",
+      "researchSummary": "Huang's reinstatement on Nov 23 removes the leadership vacuum, and the board says US government input found no national-security risk. Legal scrutiny remains wide, including the board's own investigation, the SEC accounting review and export-control inquiries, so governance stays the main watch item. No direct crypto link. A Nov 25 Washington Post report found export-banned B300 servers still offered in Shenzhen. On Nov 26 the WSJ reported Nvidia paused server shipments to four Southeast Asian countries pending export-rule checks, and a $290M settlement of the 2018 crypto-mining disclosure suit awaits court approval. On Nov 27 Bloomberg traced restricted Blackwell servers to a Shanghai site tied to Megaspeed's founder, adding to export-control scrutiny. Huang faces a closed-door House interview on Dec 1 and a public Senate Banking hearing on Dec 3. On Nov 30 Nvidia said partners plan more than 200,000 of its GPUs in Israel, phased through 2030. On Dec 1 Huang completed a roughly 12-hour closed-door House interview on export controls and governance. On Dec 2 Nvidia introduced Vera RTX Pro servers built on its Arm-based Vera CPUs. On Dec 4 Nvidia missed its 10-Q deadline, citing material weaknesses in internal controls tied to senior-management disclosures, and expects to file by Dec 9. On Dec 6 Attorney General Blanche said the DOJ has no evidence Nvidia or Huang committed a crime, while probes of companies diverting its chips continue.",
       "cryptoLink": "No direct crypto exposure verified.",
       "newsSentiment": {
         "label": "Mixed",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [
         {
@@ -17201,6 +17123,7 @@
         ]
       },
       "sources": [
+        "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
         "https://www.crn.com/news/components-peripherals/2026/nvidia-puts-enterprise-pressure-on-intel-amd-with-vera-rtx-pro-servers",
         "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
@@ -17226,7 +17149,7 @@
       "cryptoLink": "No direct crypto exposure verified.",
       "newsSentiment": {
         "label": "Positive",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [
         {
@@ -17281,7 +17204,7 @@
       "cryptoLink": "No direct crypto exposure verified.",
       "newsSentiment": {
         "label": "Mixed",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [],
       "riskFlags": {
@@ -17328,7 +17251,7 @@
       "cryptoLink": "AWS stopped accepting new customers for Amazon Managed Blockchain (Ethereum, Bitcoin, Polygon node access) on Oct 29, 2026, and will end the service on Sep 29, 2027, pointing users to self-managed Node Runners on AWS or partners such as Alchemy and QuickNode.",
       "newsSentiment": {
         "label": "Positive",
-        "asOf": "2026-12-06T04:20:00-06:00"
+        "asOf": "2026-12-07T04:20:00-06:00"
       },
       "catalysts": [],
       "riskFlags": {
